@@ -146,4 +146,32 @@
             }</string>
     <string name="pulse_important_only_title">Doar notificări importante</string>
     <string name="pulse_important_only_summary">Aprinde ecranul doar pentru persoane, apeluri, alarme și mementouri</string>
+    <string name="zeroone_home_good">Totul e în regulă</string>
+    <plurals name="zeroone_home_needs">
+        <item quantity="one">%d lucru are nevoie de tine</item>
+        <item quantity="few">%d lucruri au nevoie de tine</item>
+        <item quantity="other">%d de lucruri au nevoie de tine</item>
+    </plurals>
+    <string name="zeroone_home_needs_title">Are nevoie de tine</string>
+    <string name="zeroone_home_device">Dispozitiv</string>
+    <string name="zeroone_home_personal">Personal</string>
+    <string name="zeroone_home_safety">Siguranță</string>
+    <string name="zeroone_home_hub">Aspectul sistemului, Play Integrity, animația de pornire</string>
+    <string name="zeroone_home_current">Sistemul este la zi</string>
+    <string name="zeroone_home_patch">Corecție de securitate %1$s</string>
+    <string name="zeroone_home_hot_charge">S-a încins la încărcare</string>
+    <string name="zeroone_home_as_list">Afișează ca listă</string>
+    <string name="zeroone_home_as_tiles">Afișează ca dale</string>
+    <string name="zeroone_about_owner">Doar pentru tine</string>
+    <string name="zeroone_about_copy_text">Pentru un raport de eroare, fără numărul tău și IMEI</string>
+    <string name="zeroone_battery_day">Ultimele 24 de ore</string>
+    <string name="zeroone_battery_charging">Încărcare</string>
+    <string name="zeroone_battery_records">Înregistrări</string>
+    <string name="zeroone_charge_smart">Inteligentă</string>
+    <string name="zeroone_charge_bypass">Bypass</string>
+    <string name="zeroone_charge_off_text" formatted="false">Se încarcă normal până la 100%.</string>
+    <string name="zeroone_charge_smart_text">Se încarcă până la %1$d%%, apoi telefonul merge de la încărcător.</string>
+    <string name="zeroone_charge_bypass_text">Bateria rămâne la nivelul ei, iar telefonul merge de la încărcător. Bun pentru jocuri.</string>
+    <string name="zeroone_charge_limit">Încarcă până la</string>
+    <string name="zeroone_charge_failed">Modul de încărcare nu a putut fi schimbat</string>
 </resources>

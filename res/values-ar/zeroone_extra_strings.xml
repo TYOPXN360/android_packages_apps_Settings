@@ -135,4 +135,35 @@
     <string name="display_engine_default">الإفتراضي</string>
     <string name="pulse_important_only_title">الإشعارات المهمة فقط</string>
     <string name="pulse_important_only_summary">تشغيل الشاشة فقط للأشخاص والمكالمات والمنبهات والتذكيرات</string>
+    <string name="zeroone_home_good">كل شيء على ما يرام</string>
+    <plurals name="zeroone_home_needs">
+        <item quantity="zero">لا شيء يحتاج إليك</item>
+        <item quantity="one">أمر واحد يحتاج إليك</item>
+        <item quantity="two">أمران يحتاجان إليك</item>
+        <item quantity="few">%d أمور تحتاج إليك</item>
+        <item quantity="many">%d أمرًا يحتاج إليك</item>
+        <item quantity="other">%d أمر يحتاج إليك</item>
+    </plurals>
+    <string name="zeroone_home_needs_title">يحتاج إليك</string>
+    <string name="zeroone_home_device">الجهاز</string>
+    <string name="zeroone_home_personal">شخصي</string>
+    <string name="zeroone_home_safety">الأمان</string>
+    <string name="zeroone_home_hub">مظهر النظام وPlay Integrity وصورة الإقلاع المتحركة</string>
+    <string name="zeroone_home_current">النظام محدَّث</string>
+    <string name="zeroone_home_patch">تصحيح الأمان %1$s</string>
+    <string name="zeroone_home_hot_charge">ارتفعت الحرارة أثناء الشحن</string>
+    <string name="zeroone_home_as_list">العرض كقائمة</string>
+    <string name="zeroone_home_as_tiles">العرض كمربعات</string>
+    <string name="zeroone_about_owner">لك وحدك</string>
+    <string name="zeroone_about_copy_text">لتقرير خطأ، بدون رقمك أو IMEI</string>
+    <string name="zeroone_battery_day">آخر 24 ساعة</string>
+    <string name="zeroone_battery_charging">الشحن</string>
+    <string name="zeroone_battery_records">السجلات</string>
+    <string name="zeroone_charge_smart">ذكي</string>
+    <string name="zeroone_charge_bypass">تجاوزي</string>
+    <string name="zeroone_charge_off_text" formatted="false">يشحن بشكل عادي حتى 100%.</string>
+    <string name="zeroone_charge_smart_text">يشحن حتى %1$d%%، ثم يعمل الهاتف من الشاحن.</string>
+    <string name="zeroone_charge_bypass_text">تبقى البطارية عند مستواها ويعمل الهاتف من الشاحن. مناسب للألعاب.</string>
+    <string name="zeroone_charge_limit">الشحن حتى</string>
+    <string name="zeroone_charge_failed">تعذّر تغيير وضع الشحن</string>
 </resources>

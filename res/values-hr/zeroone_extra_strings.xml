@@ -106,4 +106,32 @@
     <string name="display_engine_default">Zadano</string>
     <string name="pulse_important_only_title">Samo važne obavijesti</string>
     <string name="pulse_important_only_summary">Uključi zaslon samo za osobe, pozive, alarme i podsjetnike</string>
+    <string name="zeroone_home_good">Sve je u redu</string>
+    <plurals name="zeroone_home_needs">
+        <item quantity="one">%d stvar treba vas</item>
+        <item quantity="few">%d stvari trebaju vas</item>
+        <item quantity="other">%d stvari treba vas</item>
+    </plurals>
+    <string name="zeroone_home_needs_title">Treba vas</string>
+    <string name="zeroone_home_device">Uređaj</string>
+    <string name="zeroone_home_personal">Osobno</string>
+    <string name="zeroone_home_safety">Sigurnost</string>
+    <string name="zeroone_home_hub">Izgled sustava, Play Integrity, animacija pokretanja</string>
+    <string name="zeroone_home_current">Sustav je ažuriran</string>
+    <string name="zeroone_home_patch">Sigurnosna zakrpa %1$s</string>
+    <string name="zeroone_home_hot_charge">Zagrijao se pri punjenju</string>
+    <string name="zeroone_home_as_list">Prikaži kao popis</string>
+    <string name="zeroone_home_as_tiles">Prikaži kao pločice</string>
+    <string name="zeroone_about_owner">Samo za vas</string>
+    <string name="zeroone_about_copy_text">Za izvješće o pogrešci, bez vašeg broja i IMEI-ja</string>
+    <string name="zeroone_battery_day">Zadnja 24 sata</string>
+    <string name="zeroone_battery_charging">Punjenje</string>
+    <string name="zeroone_battery_records">Zapisi</string>
+    <string name="zeroone_charge_smart">Pametno</string>
+    <string name="zeroone_charge_bypass">Bypass</string>
+    <string name="zeroone_charge_off_text" formatted="false">Puni se normalno do 100%.</string>
+    <string name="zeroone_charge_smart_text">Puni se do %1$d%%, a zatim telefon radi s punjača.</string>
+    <string name="zeroone_charge_bypass_text">Baterija ostaje na svojoj razini, a telefon radi s punjača. Dobro za igranje.</string>
+    <string name="zeroone_charge_limit">Puni do</string>
+    <string name="zeroone_charge_failed">Način punjenja nije promijenjen</string>
 </resources>

@@ -141,4 +141,31 @@
             }</string>
     <string name="pulse_important_only_title">Notifications importantes uniquement</string>
     <string name="pulse_important_only_summary">Allumer l\'écran uniquement pour les personnes, les appels, les alarmes et les rappels</string>
+    <string name="zeroone_home_good">Tout va bien</string>
+    <plurals name="zeroone_home_needs">
+        <item quantity="one">%d chose a besoin de vous</item>
+        <item quantity="other">%d choses ont besoin de vous</item>
+    </plurals>
+    <string name="zeroone_home_needs_title">À voir</string>
+    <string name="zeroone_home_device">Appareil</string>
+    <string name="zeroone_home_personal">Personnel</string>
+    <string name="zeroone_home_safety">Sécurité</string>
+    <string name="zeroone_home_hub">Apparence du système, Play Integrity, animation de démarrage</string>
+    <string name="zeroone_home_current">Système à jour</string>
+    <string name="zeroone_home_patch">Correctif de sécurité %1$s</string>
+    <string name="zeroone_home_hot_charge">A chauffé pendant la charge</string>
+    <string name="zeroone_home_as_list">Afficher en liste</string>
+    <string name="zeroone_home_as_tiles">Afficher en tuiles</string>
+    <string name="zeroone_about_owner">Rien que pour vous</string>
+    <string name="zeroone_about_copy_text">Pour un rapport de bug, sans votre numéro ni l\'IMEI</string>
+    <string name="zeroone_battery_day">Dernières 24 heures</string>
+    <string name="zeroone_battery_charging">Charge</string>
+    <string name="zeroone_battery_records">Historiques</string>
+    <string name="zeroone_charge_smart">Intelligente</string>
+    <string name="zeroone_charge_bypass">Bypass</string>
+    <string name="zeroone_charge_off_text" formatted="false">Charge normalement jusqu\'à 100%.</string>
+    <string name="zeroone_charge_smart_text">Charge jusqu\'à %1$d%%, puis le téléphone fonctionne sur le chargeur.</string>
+    <string name="zeroone_charge_bypass_text">La batterie reste à son niveau et le téléphone fonctionne sur le chargeur. Idéal pour jouer.</string>
+    <string name="zeroone_charge_limit">Charger jusqu\'à</string>
+    <string name="zeroone_charge_failed">Impossible de changer le mode de charge</string>
 </resources>

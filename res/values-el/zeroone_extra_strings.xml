@@ -115,4 +115,31 @@
     <string name="display_engine_default">Προεπιλογή</string>
     <string name="pulse_important_only_title">Μόνο σημαντικές ειδοποιήσεις</string>
     <string name="pulse_important_only_summary">Ενεργοποίηση οθόνης μόνο για άτομα, κλήσεις, ξυπνητήρια και υπενθυμίσεις</string>
+    <string name="zeroone_home_good">Όλα καλά</string>
+    <plurals name="zeroone_home_needs">
+        <item quantity="one">%d θέμα σας χρειάζεται</item>
+        <item quantity="other">%d θέματα σας χρειάζονται</item>
+    </plurals>
+    <string name="zeroone_home_needs_title">Σας χρειάζεται</string>
+    <string name="zeroone_home_device">Συσκευή</string>
+    <string name="zeroone_home_personal">Προσωπικά</string>
+    <string name="zeroone_home_safety">Ασφάλεια</string>
+    <string name="zeroone_home_hub">Εμφάνιση συστήματος, Play Integrity, κινούμενη εκκίνηση</string>
+    <string name="zeroone_home_current">Το σύστημα είναι ενημερωμένο</string>
+    <string name="zeroone_home_patch">Ενημέρωση ασφαλείας %1$s</string>
+    <string name="zeroone_home_hot_charge">Ζεστάθηκε στη φόρτιση</string>
+    <string name="zeroone_home_as_list">Εμφάνιση ως λίστα</string>
+    <string name="zeroone_home_as_tiles">Εμφάνιση ως πλακίδια</string>
+    <string name="zeroone_about_owner">Μόνο για εσάς</string>
+    <string name="zeroone_about_copy_text">Για αναφορά σφάλματος, χωρίς τον αριθμό σας και το IMEI</string>
+    <string name="zeroone_battery_day">Τελευταίες 24 ώρες</string>
+    <string name="zeroone_battery_charging">Φόρτιση</string>
+    <string name="zeroone_battery_records">Αρχεία</string>
+    <string name="zeroone_charge_smart">Έξυπνη</string>
+    <string name="zeroone_charge_bypass">Bypass</string>
+    <string name="zeroone_charge_off_text" formatted="false">Φορτίζει κανονικά έως το 100%.</string>
+    <string name="zeroone_charge_smart_text">Φορτίζει έως το %1$d%% και μετά το τηλέφωνο λειτουργεί από τον φορτιστή.</string>
+    <string name="zeroone_charge_bypass_text">Η μπαταρία μένει στο επίπεδό της και το τηλέφωνο λειτουργεί από τον φορτιστή. Ιδανικό για παιχνίδια.</string>
+    <string name="zeroone_charge_limit">Φόρτιση έως</string>
+    <string name="zeroone_charge_failed">Δεν ήταν δυνατή η αλλαγή της φόρτισης</string>
 </resources>

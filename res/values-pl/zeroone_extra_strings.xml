@@ -146,4 +146,33 @@
             }</string>
     <string name="pulse_important_only_title">Tylko ważne powiadomienia</string>
     <string name="pulse_important_only_summary">Włączaj ekran tylko dla osób, połączeń, alarmów i przypomnień</string>
+    <string name="zeroone_home_good">Wszystko w porządku</string>
+    <plurals name="zeroone_home_needs">
+        <item quantity="one">%d rzecz wymaga uwagi</item>
+        <item quantity="few">%d rzeczy wymagają uwagi</item>
+        <item quantity="many">%d rzeczy wymaga uwagi</item>
+        <item quantity="other">%d rzeczy wymaga uwagi</item>
+    </plurals>
+    <string name="zeroone_home_needs_title">Wymaga uwagi</string>
+    <string name="zeroone_home_device">Urządzenie</string>
+    <string name="zeroone_home_personal">Osobiste</string>
+    <string name="zeroone_home_safety">Bezpieczeństwo</string>
+    <string name="zeroone_home_hub">Wygląd systemu, Play Integrity, animacja startowa</string>
+    <string name="zeroone_home_current">System jest aktualny</string>
+    <string name="zeroone_home_patch">Poprawka zabezpieczeń %1$s</string>
+    <string name="zeroone_home_hot_charge">Nagrzał się podczas ładowania</string>
+    <string name="zeroone_home_as_list">Pokaż jako listę</string>
+    <string name="zeroone_home_as_tiles">Pokaż jako kafelki</string>
+    <string name="zeroone_about_owner">Tylko dla Ciebie</string>
+    <string name="zeroone_about_copy_text">Do zgłoszenia błędu, bez numeru i IMEI</string>
+    <string name="zeroone_battery_day">Ostatnie 24 godziny</string>
+    <string name="zeroone_battery_charging">Ładowanie</string>
+    <string name="zeroone_battery_records">Zapisy</string>
+    <string name="zeroone_charge_smart">Inteligentne</string>
+    <string name="zeroone_charge_bypass">Bypass</string>
+    <string name="zeroone_charge_off_text" formatted="false">Ładuje normalnie do 100%.</string>
+    <string name="zeroone_charge_smart_text">Ładuje do %1$d%%, potem telefon działa z ładowarki.</string>
+    <string name="zeroone_charge_bypass_text">Bateria zostaje na swoim poziomie, a telefon działa z ładowarki. Dobre do gier.</string>
+    <string name="zeroone_charge_limit">Ładuj do</string>
+    <string name="zeroone_charge_failed">Nie udało się zmienić trybu ładowania</string>
 </resources>

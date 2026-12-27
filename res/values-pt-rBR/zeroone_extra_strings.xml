@@ -203,4 +203,31 @@
     <string name="sensor_warning_message">Configurações com base nos sensores estão sujeitos a compatibilidade de hardware. Permitir o uso dos sensores para a exibição da tela ambiente pode aumentar o consumo de energia.</string>
     <string name="pulse_important_only_title">Somente notificações importantes</string>
     <string name="pulse_important_only_summary">Ligar a tela somente para pessoas, chamadas, alarmes e lembretes</string>
+    <string name="zeroone_home_good">Tudo certo</string>
+    <plurals name="zeroone_home_needs">
+        <item quantity="one">%d coisa precisa de você</item>
+        <item quantity="other">%d coisas precisam de você</item>
+    </plurals>
+    <string name="zeroone_home_needs_title">Precisa de você</string>
+    <string name="zeroone_home_device">Dispositivo</string>
+    <string name="zeroone_home_personal">Pessoal</string>
+    <string name="zeroone_home_safety">Segurança</string>
+    <string name="zeroone_home_hub">Aparência do sistema, Play Integrity, animação de inicialização</string>
+    <string name="zeroone_home_current">Sistema atualizado</string>
+    <string name="zeroone_home_patch">Patch de segurança %1$s</string>
+    <string name="zeroone_home_hot_charge">Esquentou ao carregar</string>
+    <string name="zeroone_home_as_list">Mostrar como lista</string>
+    <string name="zeroone_home_as_tiles">Mostrar como blocos</string>
+    <string name="zeroone_about_owner">Só para você</string>
+    <string name="zeroone_about_copy_text">Para um relatório de bug, sem seu número e IMEI</string>
+    <string name="zeroone_battery_day">Últimas 24 horas</string>
+    <string name="zeroone_battery_charging">Carregamento</string>
+    <string name="zeroone_battery_records">Registros</string>
+    <string name="zeroone_charge_smart">Inteligente</string>
+    <string name="zeroone_charge_bypass">Bypass</string>
+    <string name="zeroone_charge_off_text" formatted="false">Carrega normalmente até 100%.</string>
+    <string name="zeroone_charge_smart_text">Carrega até %1$d%% e depois o telefone funciona pelo carregador.</string>
+    <string name="zeroone_charge_bypass_text">A bateria fica no nível atual e o telefone funciona pelo carregador. Bom para jogos.</string>
+    <string name="zeroone_charge_limit">Carregar até</string>
+    <string name="zeroone_charge_failed">Não foi possível mudar o modo de carregamento</string>
 </resources>

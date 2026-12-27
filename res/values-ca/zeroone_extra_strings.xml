@@ -95,4 +95,31 @@
     <string name="display_engine_default">Per defecte</string>
     <string name="pulse_important_only_title">Només notificacions importants</string>
     <string name="pulse_important_only_summary">Encén la pantalla només per a persones, trucades, alarmes i recordatoris</string>
+    <string name="zeroone_home_good">Tot correcte</string>
+    <plurals name="zeroone_home_needs">
+        <item quantity="one">%d cosa et necessita</item>
+        <item quantity="other">%d coses et necessiten</item>
+    </plurals>
+    <string name="zeroone_home_needs_title">Et necessita</string>
+    <string name="zeroone_home_device">Dispositiu</string>
+    <string name="zeroone_home_personal">Personal</string>
+    <string name="zeroone_home_safety">Seguretat</string>
+    <string name="zeroone_home_hub">Aspecte del sistema, Play Integrity, animació d\'arrencada</string>
+    <string name="zeroone_home_current">Sistema actualitzat</string>
+    <string name="zeroone_home_patch">Pedaç de seguretat %1$s</string>
+    <string name="zeroone_home_hot_charge">S\'ha escalfat carregant</string>
+    <string name="zeroone_home_as_list">Mostra com a llista</string>
+    <string name="zeroone_home_as_tiles">Mostra com a mosaic</string>
+    <string name="zeroone_about_owner">Només per a tu</string>
+    <string name="zeroone_about_copy_text">Per a un informe d\'errors, sense el teu número ni l\'IMEI</string>
+    <string name="zeroone_battery_day">Últimes 24 hores</string>
+    <string name="zeroone_battery_charging">Càrrega</string>
+    <string name="zeroone_battery_records">Registres</string>
+    <string name="zeroone_charge_smart">Intel·ligent</string>
+    <string name="zeroone_charge_bypass">Bypass</string>
+    <string name="zeroone_charge_off_text" formatted="false">Carrega normalment fins al 100%.</string>
+    <string name="zeroone_charge_smart_text">Carrega fins al %1$d%% i després el telèfon funciona amb el carregador.</string>
+    <string name="zeroone_charge_bypass_text">La bateria es manté al seu nivell i el telèfon funciona amb el carregador. Ideal per jugar.</string>
+    <string name="zeroone_charge_limit">Carrega fins al</string>
+    <string name="zeroone_charge_failed">No s\'ha pogut canviar el mode de càrrega</string>
 </resources>

@@ -4,6 +4,7 @@
      SPDX-License-Identifier: Apache-2.0
 -->
 <resources>
-    <color name="zeroone_brand_cyan">#00D4FF</color>
-    <color name="zeroone_brand_violet">#7C5CFF</color>
+    <!-- The same grounds as rememberGrounds() of ZeroOneExpressiveUI: a page and the rows on it -->
+    <color name="zeroone_page">@color/settingslib_materialColorSurfaceContainer</color>
+    <color name="zeroone_row">@color/settingslib_materialColorSurfaceContainerLowest</color>
 </resources>

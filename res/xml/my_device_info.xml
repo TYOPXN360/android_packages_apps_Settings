@@ -153,7 +153,7 @@
         <Preference
             android:key="zeroone_version"
             android:order="43"
-            android:title="@string/zeroone_about_zeroone_version"
+            android:title="@string/zeroone_version"
             android:summary="@string/summary_placeholder"
             settings:enableCopying="true"
             settings:controller="com.android.settings.deviceinfo.firmwareversion.ZeroOneVersionPreferenceController"/>

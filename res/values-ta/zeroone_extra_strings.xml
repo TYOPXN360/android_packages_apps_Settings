@@ -47,4 +47,31 @@
     <string name="display_engine_default">இயல்புநிலை</string>
     <string name="pulse_important_only_title">முக்கியமான அறிவிப்புகள் மட்டும்</string>
     <string name="pulse_important_only_summary">நபர்கள், அழைப்புகள், அலாரங்கள், நினைவூட்டல்களுக்கு மட்டும் திரையை இயக்கும்</string>
+    <string name="zeroone_home_good">அனைத்தும் நன்று</string>
+    <plurals name="zeroone_home_needs">
+        <item quantity="one">%d விஷயம் உங்களுக்காகக் காத்திருக்கிறது</item>
+        <item quantity="other">%d விஷயங்கள் உங்களுக்காகக் காத்திருக்கின்றன</item>
+    </plurals>
+    <string name="zeroone_home_needs_title">கவனிக்க வேண்டியவை</string>
+    <string name="zeroone_home_device">சாதனம்</string>
+    <string name="zeroone_home_personal">தனிப்பட்டவை</string>
+    <string name="zeroone_home_safety">பாதுகாப்பு</string>
+    <string name="zeroone_home_hub">சிஸ்டம் தோற்றம், Play Integrity, துவக்க அனிமேஷன்</string>
+    <string name="zeroone_home_current">சிஸ்டம் புதுப்பித்த நிலையில் உள்ளது</string>
+    <string name="zeroone_home_patch">பாதுகாப்பு பேட்ச் %1$s</string>
+    <string name="zeroone_home_hot_charge">சார்ஜ் ஆகும்போது சூடானது</string>
+    <string name="zeroone_home_as_list">பட்டியலாகக் காட்டு</string>
+    <string name="zeroone_home_as_tiles">கட்டங்களாகக் காட்டு</string>
+    <string name="zeroone_about_owner">உங்களுக்கு மட்டும்</string>
+    <string name="zeroone_about_copy_text">பிழை அறிக்கைக்கு, உங்கள் எண் மற்றும் IMEI இல்லாமல்</string>
+    <string name="zeroone_battery_day">கடந்த 24 மணிநேரம்</string>
+    <string name="zeroone_battery_charging">சார்ஜிங்</string>
+    <string name="zeroone_battery_records">பதிவுகள்</string>
+    <string name="zeroone_charge_smart">ஸ்மார்ட்</string>
+    <string name="zeroone_charge_bypass">பைபாஸ்</string>
+    <string name="zeroone_charge_off_text" formatted="false">வழக்கம்போல் 100% வரை சார்ஜ் ஆகும்.</string>
+    <string name="zeroone_charge_smart_text">%1$d%% வரை சார்ஜ் ஆகும், பிறகு ஃபோன் சார்ஜரில் இயங்கும்.</string>
+    <string name="zeroone_charge_bypass_text">பேட்டரி அதன் அளவிலேயே இருக்கும், ஃபோன் சார்ஜரில் இயங்கும். கேமிங்கிற்கு ஏற்றது.</string>
+    <string name="zeroone_charge_limit">சார்ஜ் வரம்பு</string>
+    <string name="zeroone_charge_failed">சார்ஜிங் பயன்முறையை மாற்ற முடியவில்லை</string>
 </resources>

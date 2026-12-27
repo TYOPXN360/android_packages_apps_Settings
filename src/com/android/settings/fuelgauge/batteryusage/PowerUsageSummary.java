@@ -140,6 +140,7 @@ public class PowerUsageSummary extends PowerUsageBase
     @Override
     public void onResume() {
         super.onResume();
+        org.zeroone.settings.ZeroOneBatteryPage.hideEmptyGroups(getPreferenceScreen());
         getContentResolver()
                 .registerContentObserver(
                         Global.getUriFor(Global.BATTERY_ESTIMATES_LAST_UPDATE_TIME),

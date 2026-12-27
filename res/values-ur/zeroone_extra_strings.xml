@@ -85,4 +85,31 @@
     <string name="display_engine_default">پہلے سے طے شدہ</string>
     <string name="pulse_important_only_title">صرف اہم اطلاعات</string>
     <string name="pulse_important_only_summary">اسکرین صرف لوگوں، کالز، الارمز اور یاد دہانیوں کے لیے آن کریں</string>
+    <string name="zeroone_home_good">سب ٹھیک ہے</string>
+    <plurals name="zeroone_home_needs">
+        <item quantity="one">%d چیز کو آپ کی ضرورت ہے</item>
+        <item quantity="other">%d چیزوں کو آپ کی ضرورت ہے</item>
+    </plurals>
+    <string name="zeroone_home_needs_title">آپ کی ضرورت ہے</string>
+    <string name="zeroone_home_device">آلہ</string>
+    <string name="zeroone_home_personal">ذاتی</string>
+    <string name="zeroone_home_safety">حفاظت</string>
+    <string name="zeroone_home_hub">سسٹم کی شکل، Play Integrity، بوٹ اینیمیشن</string>
+    <string name="zeroone_home_current">سسٹم اپ ٹو ڈیٹ ہے</string>
+    <string name="zeroone_home_patch">سیکیورٹی پیچ %1$s</string>
+    <string name="zeroone_home_hot_charge">چارجنگ کے دوران گرم ہوا</string>
+    <string name="zeroone_home_as_list">فہرست کی طرح دکھائیں</string>
+    <string name="zeroone_home_as_tiles">ٹائلز کی طرح دکھائیں</string>
+    <string name="zeroone_about_owner">صرف آپ کے لیے</string>
+    <string name="zeroone_about_copy_text">بگ رپورٹ کے لیے، آپ کے نمبر اور IMEI کے بغیر</string>
+    <string name="zeroone_battery_day">پچھلے 24 گھنٹے</string>
+    <string name="zeroone_battery_charging">چارجنگ</string>
+    <string name="zeroone_battery_records">ریکارڈز</string>
+    <string name="zeroone_charge_smart">اسمارٹ</string>
+    <string name="zeroone_charge_bypass">بائی پاس</string>
+    <string name="zeroone_charge_off_text" formatted="false">معمول کے مطابق 100% تک چارج کرتا ہے۔</string>
+    <string name="zeroone_charge_smart_text">%1$d%% تک چارج کرتا ہے، پھر فون چارجر سے چلتا ہے۔</string>
+    <string name="zeroone_charge_bypass_text">بیٹری اپنی سطح پر رہتی ہے اور فون چارجر سے چلتا ہے۔ گیمنگ کے لیے اچھا۔</string>
+    <string name="zeroone_charge_limit">چارج کی حد</string>
+    <string name="zeroone_charge_failed">چارجنگ موڈ تبدیل نہیں ہو سکا</string>
 </resources>

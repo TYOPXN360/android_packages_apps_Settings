@@ -107,4 +107,31 @@
     <string name="display_engine_default">Defolt</string>
     <string name="pulse_important_only_title">Yalnız vacib bildirişlər</string>
     <string name="pulse_important_only_summary">Ekranı yalnız insanlar, zənglər, zəngli saatlar və xatırlatmalar üçün yandırın</string>
+    <string name="zeroone_home_good">Hər şey qaydasındadır</string>
+    <plurals name="zeroone_home_needs">
+        <item quantity="one">%d şey sizi gözləyir</item>
+        <item quantity="other">%d şey sizi gözləyir</item>
+    </plurals>
+    <string name="zeroone_home_needs_title">Sizi gözləyir</string>
+    <string name="zeroone_home_device">Cihaz</string>
+    <string name="zeroone_home_personal">Şəxsi</string>
+    <string name="zeroone_home_safety">Təhlükəsizlik</string>
+    <string name="zeroone_home_hub">Sistem görünüşü, Play Integrity, açılış animasiyası</string>
+    <string name="zeroone_home_current">Sistem yenidir</string>
+    <string name="zeroone_home_patch">Təhlükəsizlik yaması %1$s</string>
+    <string name="zeroone_home_hot_charge">Şarj zamanı qızdı</string>
+    <string name="zeroone_home_as_list">Siyahı kimi göstər</string>
+    <string name="zeroone_home_as_tiles">Xanalar kimi göstər</string>
+    <string name="zeroone_about_owner">Yalnız sizin üçün</string>
+    <string name="zeroone_about_copy_text">Xəta hesabatı üçün, nömrəniz və IMEI olmadan</string>
+    <string name="zeroone_battery_day">Son 24 saat</string>
+    <string name="zeroone_battery_charging">Şarj</string>
+    <string name="zeroone_battery_records">Qeydlər</string>
+    <string name="zeroone_charge_smart">Ağıllı</string>
+    <string name="zeroone_charge_bypass">Bypass</string>
+    <string name="zeroone_charge_off_text" formatted="false">100%-ə qədər adi qaydada şarj edir.</string>
+    <string name="zeroone_charge_smart_text">%1$d%%-ə qədər şarj edir, sonra telefon adapterdən işləyir.</string>
+    <string name="zeroone_charge_bypass_text">Batareya öz səviyyəsində qalır, telefon adapterdən işləyir. Oyun üçün yaxşıdır.</string>
+    <string name="zeroone_charge_limit">Şarj həddi</string>
+    <string name="zeroone_charge_failed">Şarj rejimi dəyişdirilmədi</string>
 </resources>

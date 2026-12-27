@@ -146,4 +146,31 @@
             }</string>
     <string name="pulse_important_only_title">Csak fontos értesítések</string>
     <string name="pulse_important_only_summary">A képernyő csak személyek, hívások, ébresztések és emlékeztetők esetén kapcsol be</string>
+    <string name="zeroone_home_good">Minden rendben</string>
+    <plurals name="zeroone_home_needs">
+        <item quantity="one">%d dolog vár rád</item>
+        <item quantity="other">%d dolog vár rád</item>
+    </plurals>
+    <string name="zeroone_home_needs_title">Rád vár</string>
+    <string name="zeroone_home_device">Eszköz</string>
+    <string name="zeroone_home_personal">Személyes</string>
+    <string name="zeroone_home_safety">Biztonság</string>
+    <string name="zeroone_home_hub">Rendszer megjelenése, Play Integrity, indítási animáció</string>
+    <string name="zeroone_home_current">A rendszer naprakész</string>
+    <string name="zeroone_home_patch">Biztonsági javítás: %1$s</string>
+    <string name="zeroone_home_hot_charge">Töltéskor felforrósodott</string>
+    <string name="zeroone_home_as_list">Megjelenítés listaként</string>
+    <string name="zeroone_home_as_tiles">Megjelenítés csempékként</string>
+    <string name="zeroone_about_owner">Csak neked</string>
+    <string name="zeroone_about_copy_text">Hibajelentéshez, a számod és az IMEI nélkül</string>
+    <string name="zeroone_battery_day">Utolsó 24 óra</string>
+    <string name="zeroone_battery_charging">Töltés</string>
+    <string name="zeroone_battery_records">Feljegyzések</string>
+    <string name="zeroone_charge_smart">Okos</string>
+    <string name="zeroone_charge_bypass">Bypass</string>
+    <string name="zeroone_charge_off_text" formatted="false">Normálisan tölt 100%-ig.</string>
+    <string name="zeroone_charge_smart_text">%1$d%%-ig tölt, utána a telefon a töltőről működik.</string>
+    <string name="zeroone_charge_bypass_text">Az akkumulátor a szintjén marad, a telefon a töltőről működik. Játékhoz jó.</string>
+    <string name="zeroone_charge_limit">Töltés eddig</string>
+    <string name="zeroone_charge_failed">A töltési mód nem változott meg</string>
 </resources>

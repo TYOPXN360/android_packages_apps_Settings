@@ -143,4 +143,30 @@
     }</string>
     <string name="pulse_important_only_title">重要な通知のみ</string>
     <string name="pulse_important_only_summary">会話、着信、アラーム、リマインダーのときだけ画面をオンにします</string>
+    <string name="zeroone_home_good">すべて良好</string>
+    <plurals name="zeroone_home_needs">
+        <item quantity="other">確認が必要な項目: %d 件</item>
+    </plurals>
+    <string name="zeroone_home_needs_title">確認が必要</string>
+    <string name="zeroone_home_device">デバイス</string>
+    <string name="zeroone_home_personal">個人用</string>
+    <string name="zeroone_home_safety">安全</string>
+    <string name="zeroone_home_hub">システムの外観、Play Integrity、起動アニメーション</string>
+    <string name="zeroone_home_current">システムは最新です</string>
+    <string name="zeroone_home_patch">セキュリティ パッチ %1$s</string>
+    <string name="zeroone_home_hot_charge">充電中に高温になりました</string>
+    <string name="zeroone_home_as_list">リストで表示</string>
+    <string name="zeroone_home_as_tiles">タイルで表示</string>
+    <string name="zeroone_about_owner">あなただけに表示</string>
+    <string name="zeroone_about_copy_text">バグ報告用（電話番号と IMEI は含みません）</string>
+    <string name="zeroone_battery_day">過去 24 時間</string>
+    <string name="zeroone_battery_charging">充電</string>
+    <string name="zeroone_battery_records">記録</string>
+    <string name="zeroone_charge_smart">スマート</string>
+    <string name="zeroone_charge_bypass">バイパス</string>
+    <string name="zeroone_charge_off_text" formatted="false">通常どおり 100% まで充電します。</string>
+    <string name="zeroone_charge_smart_text">%1$d%% まで充電し、その後は充電器の電力で動作します。</string>
+    <string name="zeroone_charge_bypass_text">電池残量を保ったまま、充電器の電力で動作します。ゲームに最適です。</string>
+    <string name="zeroone_charge_limit">充電の上限</string>
+    <string name="zeroone_charge_failed">充電モードを変更できませんでした</string>
 </resources>

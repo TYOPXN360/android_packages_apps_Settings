@@ -27,13 +27,13 @@ import com.android.settings.fuelgauge.BatteryHeaderPreference
 import com.android.settings.utils.makeLaunchIntent
 import com.android.settingslib.metadata.PreferenceAvailabilityProvider
 import com.android.settingslib.metadata.PreferenceIconProvider
+import com.android.settingslib.metadata.PreferenceCategory
 import com.android.settingslib.metadata.PreferenceMetadata
 import com.android.settingslib.metadata.ProvidePreferenceScreen
 import com.android.settingslib.metadata.preferenceHierarchy
 import com.android.settingslib.metadata.preferencesapi.PreferencesApiScreen.Companion.APP_FUNCTION_BATTERY
 import com.android.settingslib.metadata.preferencesapi.Stability
 import com.android.settingslib.widget.SettingsThemeHelper.isExpressiveTheme
-import com.android.settingslib.widget.UntitledPreferenceCategoryMetadata
 import kotlinx.coroutines.CoroutineScope
 
 @ProvidePreferenceScreen(PowerUsageSummaryScreen.KEY)
@@ -84,16 +84,18 @@ open class PowerUsageSummaryScreen :
     override fun getPreferenceHierarchy(context: Context, coroutineScope: CoroutineScope) =
         preferenceHierarchy(context) {
             +BatteryHeaderPreference()
-            +UntitledPreferenceCategoryMetadata(
-                key = "power_usage_summary_category",
+            +PreferenceCategory(
+                "power_usage_summary_category",
                 purpose = R.string.power_usage_summary_category_purpose,
+                R.string.usage,
             ) +=
                 {
                     +PowerUsageAdvancedScreen.KEY
                 }
-            +UntitledPreferenceCategoryMetadata(
-                key = "percentage_category",
+            +PreferenceCategory(
+                "percentage_category",
                 purpose = R.string.percentage_category_purpose,
+                R.string.status_bar_settings_title,
             ) +=
                 {
                     +BatteryPercentageSwitchPreference()

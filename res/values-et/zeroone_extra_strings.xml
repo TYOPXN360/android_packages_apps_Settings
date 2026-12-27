@@ -138,4 +138,31 @@
     <string name="display_engine_default">Vaikimisi</string>
     <string name="pulse_important_only_title">Ainult olulised märguanded</string>
     <string name="pulse_important_only_summary">Lülita ekraan sisse ainult inimeste, kõnede, äratuste ja meeldetuletuste puhul</string>
+    <string name="zeroone_home_good">Kõik on korras</string>
+    <plurals name="zeroone_home_needs">
+        <item quantity="one">%d asi vajab sind</item>
+        <item quantity="other">%d asja vajab sind</item>
+    </plurals>
+    <string name="zeroone_home_needs_title">Vajab sind</string>
+    <string name="zeroone_home_device">Seade</string>
+    <string name="zeroone_home_personal">Isiklik</string>
+    <string name="zeroone_home_safety">Turvalisus</string>
+    <string name="zeroone_home_hub">Süsteemi välimus, Play Integrity, käivitusanimatsioon</string>
+    <string name="zeroone_home_current">Süsteem on ajakohane</string>
+    <string name="zeroone_home_patch">Turvapaik %1$s</string>
+    <string name="zeroone_home_hot_charge">Läks laadimisel kuumaks</string>
+    <string name="zeroone_home_as_list">Kuva loendina</string>
+    <string name="zeroone_home_as_tiles">Kuva paanidena</string>
+    <string name="zeroone_about_owner">Ainult sulle</string>
+    <string name="zeroone_about_copy_text">Veateate jaoks, ilma sinu numbri ja IMEI-ta</string>
+    <string name="zeroone_battery_day">Viimased 24 tundi</string>
+    <string name="zeroone_battery_charging">Laadimine</string>
+    <string name="zeroone_battery_records">Kirjed</string>
+    <string name="zeroone_charge_smart">Nutikas</string>
+    <string name="zeroone_charge_bypass">Bypass</string>
+    <string name="zeroone_charge_off_text" formatted="false">Laeb tavapäraselt 100%-ni.</string>
+    <string name="zeroone_charge_smart_text">Laeb %1$d%%-ni, seejärel töötab telefon laadijalt.</string>
+    <string name="zeroone_charge_bypass_text">Aku püsib oma tasemel ja telefon töötab laadijalt. Sobib mängimiseks.</string>
+    <string name="zeroone_charge_limit">Lae kuni</string>
+    <string name="zeroone_charge_failed">Laadimisrežiimi ei saanud muuta</string>
 </resources>

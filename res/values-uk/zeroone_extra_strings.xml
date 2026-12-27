@@ -282,4 +282,33 @@
     <string name="app_lock_options_summary">Повторне блокування, автоматичний запит і окремий PIN-код або ключ</string>
     <string name="pulse_important_only_title">Лише важливі сповіщення</string>
     <string name="pulse_important_only_summary">Вмикати екран лише для людей, викликів, будильників і нагадувань</string>
+    <string name="zeroone_home_good">Усе гаразд</string>
+    <plurals name="zeroone_home_needs">
+        <item quantity="one">%d справа потребує уваги</item>
+        <item quantity="few">%d справи потребують уваги</item>
+        <item quantity="many">%d справ потребують уваги</item>
+        <item quantity="other">%d справи потребують уваги</item>
+    </plurals>
+    <string name="zeroone_home_needs_title">Потребує уваги</string>
+    <string name="zeroone_home_device">Пристрій</string>
+    <string name="zeroone_home_personal">Особисте</string>
+    <string name="zeroone_home_safety">Безпека</string>
+    <string name="zeroone_home_hub">Вигляд системи, Play Integrity, анімація завантаження</string>
+    <string name="zeroone_home_current">Систему оновлено</string>
+    <string name="zeroone_home_patch">Виправлення безпеки %1$s</string>
+    <string name="zeroone_home_hot_charge">Нагрівся під час заряджання</string>
+    <string name="zeroone_home_as_list">Показати списком</string>
+    <string name="zeroone_home_as_tiles">Показати плитками</string>
+    <string name="zeroone_about_owner">Лише для вас</string>
+    <string name="zeroone_about_copy_text">Для звіту про помилку, без номера та IMEI</string>
+    <string name="zeroone_battery_day">Останні 24 години</string>
+    <string name="zeroone_battery_charging">Заряджання</string>
+    <string name="zeroone_battery_records">Записи</string>
+    <string name="zeroone_charge_smart">Розумне</string>
+    <string name="zeroone_charge_bypass">Обхід</string>
+    <string name="zeroone_charge_off_text" formatted="false">Звичайне заряджання до 100%.</string>
+    <string name="zeroone_charge_smart_text">Заряджає до %1$d%%, потім телефон працює від зарядного пристрою.</string>
+    <string name="zeroone_charge_bypass_text">Батарея лишається на своєму рівні, телефон працює від зарядного пристрою. Добре для ігор.</string>
+    <string name="zeroone_charge_limit">Заряджати до</string>
+    <string name="zeroone_charge_failed">Не вдалося змінити режим заряджання</string>
 </resources>

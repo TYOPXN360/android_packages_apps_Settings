@@ -140,4 +140,31 @@
             }</string>
     <string name="pulse_important_only_title">فقط اعلان‌های مهم</string>
     <string name="pulse_important_only_summary">روشن شدن صفحه فقط برای افراد، تماس‌ها، زنگ‌ها و یادآورها</string>
+    <string name="zeroone_home_good">همه‌چیز خوب است</string>
+    <plurals name="zeroone_home_needs">
+        <item quantity="one">%d مورد به شما نیاز دارد</item>
+        <item quantity="other">%d مورد به شما نیاز دارد</item>
+    </plurals>
+    <string name="zeroone_home_needs_title">به شما نیاز دارد</string>
+    <string name="zeroone_home_device">دستگاه</string>
+    <string name="zeroone_home_personal">شخصی</string>
+    <string name="zeroone_home_safety">ایمنی</string>
+    <string name="zeroone_home_hub">ظاهر سیستم، Play Integrity، پویانمایی راه‌اندازی</string>
+    <string name="zeroone_home_current">سیستم به‌روز است</string>
+    <string name="zeroone_home_patch">وصله امنیتی %1$s</string>
+    <string name="zeroone_home_hot_charge">هنگام شارژ داغ شد</string>
+    <string name="zeroone_home_as_list">نمایش به‌صورت فهرست</string>
+    <string name="zeroone_home_as_tiles">نمایش به‌صورت کاشی</string>
+    <string name="zeroone_about_owner">فقط برای شما</string>
+    <string name="zeroone_about_copy_text">برای گزارش اشکال، بدون شماره و IMEI</string>
+    <string name="zeroone_battery_day">۲۴ ساعت گذشته</string>
+    <string name="zeroone_battery_charging">شارژ</string>
+    <string name="zeroone_battery_records">سوابق</string>
+    <string name="zeroone_charge_smart">هوشمند</string>
+    <string name="zeroone_charge_bypass">گذرگاه</string>
+    <string name="zeroone_charge_off_text" formatted="false">به‌طور عادی تا 100% شارژ می‌کند.</string>
+    <string name="zeroone_charge_smart_text">تا %1$d%% شارژ می‌کند، سپس تلفن با شارژر کار می‌کند.</string>
+    <string name="zeroone_charge_bypass_text">باتری در سطح خود می‌ماند و تلفن با شارژر کار می‌کند. مناسب بازی.</string>
+    <string name="zeroone_charge_limit">شارژ تا</string>
+    <string name="zeroone_charge_failed">حالت شارژ تغییر نکرد</string>
 </resources>

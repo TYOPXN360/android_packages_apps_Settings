@@ -146,4 +146,31 @@
             }</string>
     <string name="pulse_important_only_title">Yalnızca önemli bildirimler</string>
     <string name="pulse_important_only_summary">Ekranı yalnızca kişiler, aramalar, alarmlar ve hatırlatıcılar için aç</string>
+    <string name="zeroone_home_good">Her şey yolunda</string>
+    <plurals name="zeroone_home_needs">
+        <item quantity="one">%d şey sizi bekliyor</item>
+        <item quantity="other">%d şey sizi bekliyor</item>
+    </plurals>
+    <string name="zeroone_home_needs_title">Sizi bekliyor</string>
+    <string name="zeroone_home_device">Cihaz</string>
+    <string name="zeroone_home_personal">Kişisel</string>
+    <string name="zeroone_home_safety">Güvenlik</string>
+    <string name="zeroone_home_hub">Sistem görünümü, Play Integrity, açılış animasyonu</string>
+    <string name="zeroone_home_current">Sistem güncel</string>
+    <string name="zeroone_home_patch">Güvenlik yaması %1$s</string>
+    <string name="zeroone_home_hot_charge">Şarjda ısındı</string>
+    <string name="zeroone_home_as_list">Liste olarak göster</string>
+    <string name="zeroone_home_as_tiles">Kutucuk olarak göster</string>
+    <string name="zeroone_about_owner">Yalnızca sizin için</string>
+    <string name="zeroone_about_copy_text">Hata raporu için, numaranız ve IMEI olmadan</string>
+    <string name="zeroone_battery_day">Son 24 saat</string>
+    <string name="zeroone_battery_charging">Şarj</string>
+    <string name="zeroone_battery_records">Kayıtlar</string>
+    <string name="zeroone_charge_smart">Akıllı</string>
+    <string name="zeroone_charge_bypass">Bypass</string>
+    <string name="zeroone_charge_off_text" formatted="false">Normal şekilde %100 olana kadar şarj eder.</string>
+    <string name="zeroone_charge_smart_text">%%%1$d olana kadar şarj eder, sonra telefon şarj cihazından çalışır.</string>
+    <string name="zeroone_charge_bypass_text">Pil seviyesinde kalır ve telefon şarj cihazından çalışır. Oyun için uygundur.</string>
+    <string name="zeroone_charge_limit">Şarj sınırı</string>
+    <string name="zeroone_charge_failed">Şarj modu değiştirilemedi</string>
 </resources>

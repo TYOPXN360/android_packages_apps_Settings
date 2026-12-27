@@ -90,4 +90,31 @@
     <string name="display_engine_default">Oletus</string>
     <string name="pulse_important_only_title">Vain tärkeät ilmoitukset</string>
     <string name="pulse_important_only_summary">Sytytä näyttö vain ihmisille, puheluille, herätyksille ja muistutuksille</string>
+    <string name="zeroone_home_good">Kaikki kunnossa</string>
+    <plurals name="zeroone_home_needs">
+        <item quantity="one">%d asia tarvitsee sinua</item>
+        <item quantity="other">%d asiaa tarvitsee sinua</item>
+    </plurals>
+    <string name="zeroone_home_needs_title">Tarvitsee sinua</string>
+    <string name="zeroone_home_device">Laite</string>
+    <string name="zeroone_home_personal">Henkilökohtainen</string>
+    <string name="zeroone_home_safety">Turvallisuus</string>
+    <string name="zeroone_home_hub">Järjestelmän ulkoasu, Play Integrity, käynnistysanimaatio</string>
+    <string name="zeroone_home_current">Järjestelmä on ajan tasalla</string>
+    <string name="zeroone_home_patch">Tietoturvakorjaus %1$s</string>
+    <string name="zeroone_home_hot_charge">Kuumeni latauksessa</string>
+    <string name="zeroone_home_as_list">Näytä luettelona</string>
+    <string name="zeroone_home_as_tiles">Näytä ruutuina</string>
+    <string name="zeroone_about_owner">Vain sinulle</string>
+    <string name="zeroone_about_copy_text">Virheraporttia varten, ilman numeroasi ja IMEI-koodia</string>
+    <string name="zeroone_battery_day">Viimeiset 24 tuntia</string>
+    <string name="zeroone_battery_charging">Lataus</string>
+    <string name="zeroone_battery_records">Tallenteet</string>
+    <string name="zeroone_charge_smart">Älykäs</string>
+    <string name="zeroone_charge_bypass">Ohitus</string>
+    <string name="zeroone_charge_off_text" formatted="false">Lataa normaalisti 100%:iin.</string>
+    <string name="zeroone_charge_smart_text">Lataa %1$d%%:iin, minkä jälkeen puhelin toimii laturilla.</string>
+    <string name="zeroone_charge_bypass_text">Akku pysyy tasollaan ja puhelin toimii laturilla. Sopii pelaamiseen.</string>
+    <string name="zeroone_charge_limit">Lataa enintään</string>
+    <string name="zeroone_charge_failed">Lataustilaa ei voitu muuttaa</string>
 </resources>

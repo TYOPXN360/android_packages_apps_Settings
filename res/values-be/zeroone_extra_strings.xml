@@ -136,4 +136,33 @@
     <string name="display_engine_default">Па змаўчанні</string>
     <string name="pulse_important_only_title">Толькі важныя апавяшчэнні</string>
     <string name="pulse_important_only_summary">Уключаць экран толькі для людзей, выклікаў, будзільнікаў і напамінаў</string>
+    <string name="zeroone_home_good">Усё добра</string>
+    <plurals name="zeroone_home_needs">
+        <item quantity="one">%d справа патрабуе ўвагі</item>
+        <item quantity="few">%d справы патрабуюць увагі</item>
+        <item quantity="many">%d спраў патрабуюць увагі</item>
+        <item quantity="other">%d справы патрабуюць увагі</item>
+    </plurals>
+    <string name="zeroone_home_needs_title">Патрабуе ўвагі</string>
+    <string name="zeroone_home_device">Прылада</string>
+    <string name="zeroone_home_personal">Асабістае</string>
+    <string name="zeroone_home_safety">Бяспека</string>
+    <string name="zeroone_home_hub">Выгляд сістэмы, Play Integrity, анімацыя загрузкі</string>
+    <string name="zeroone_home_current">Сістэма абноўлена</string>
+    <string name="zeroone_home_patch">Выпраўленне бяспекі %1$s</string>
+    <string name="zeroone_home_hot_charge">Нагрэўся падчас зарадкі</string>
+    <string name="zeroone_home_as_list">Паказаць спісам</string>
+    <string name="zeroone_home_as_tiles">Паказаць пліткамі</string>
+    <string name="zeroone_about_owner">Толькі для вас</string>
+    <string name="zeroone_about_copy_text">Для справаздачы пра памылку, без нумара і IMEI</string>
+    <string name="zeroone_battery_day">Апошнія 24 гадзіны</string>
+    <string name="zeroone_battery_charging">Зарадка</string>
+    <string name="zeroone_battery_records">Запісы</string>
+    <string name="zeroone_charge_smart">Разумны</string>
+    <string name="zeroone_charge_bypass">Абыход</string>
+    <string name="zeroone_charge_off_text" formatted="false">Звычайная зарадка да 100%.</string>
+    <string name="zeroone_charge_smart_text">Зараджае да %1$d%%, потым тэлефон працуе ад зараднай прылады.</string>
+    <string name="zeroone_charge_bypass_text">Акумулятар застаецца на сваім узроўні, тэлефон працуе ад зараднай прылады. Добра для гульняў.</string>
+    <string name="zeroone_charge_limit">Зараджаць да</string>
+    <string name="zeroone_charge_failed">Не ўдалося змяніць рэжым зарадкі</string>
 </resources>

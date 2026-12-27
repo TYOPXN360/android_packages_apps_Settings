@@ -58,4 +58,31 @@
     <string name="display_engine_default">Standard</string>
     <string name="pulse_important_only_title">Kun vigtige notifikationer</string>
     <string name="pulse_important_only_summary">Tænd kun skærmen for personer, opkald, alarmer og påmindelser</string>
+    <string name="zeroone_home_good">Alt er godt</string>
+    <plurals name="zeroone_home_needs">
+        <item quantity="one">%d ting kræver dig</item>
+        <item quantity="other">%d ting kræver dig</item>
+    </plurals>
+    <string name="zeroone_home_needs_title">Kræver dig</string>
+    <string name="zeroone_home_device">Enhed</string>
+    <string name="zeroone_home_personal">Personligt</string>
+    <string name="zeroone_home_safety">Sikkerhed</string>
+    <string name="zeroone_home_hub">Systemets udseende, Play Integrity, startanimation</string>
+    <string name="zeroone_home_current">Systemet er opdateret</string>
+    <string name="zeroone_home_patch">Sikkerhedsrettelse %1$s</string>
+    <string name="zeroone_home_hot_charge">Blev varm under opladning</string>
+    <string name="zeroone_home_as_list">Vis som liste</string>
+    <string name="zeroone_home_as_tiles">Vis som felter</string>
+    <string name="zeroone_about_owner">Kun til dig</string>
+    <string name="zeroone_about_copy_text">Til en fejlrapport, uden dit nummer og IMEI</string>
+    <string name="zeroone_battery_day">Seneste 24 timer</string>
+    <string name="zeroone_battery_charging">Opladning</string>
+    <string name="zeroone_battery_records">Registreringer</string>
+    <string name="zeroone_charge_smart">Smart</string>
+    <string name="zeroone_charge_bypass">Bypass</string>
+    <string name="zeroone_charge_off_text" formatted="false">Oplader normalt til 100%.</string>
+    <string name="zeroone_charge_smart_text">Oplader til %1$d%%, og derefter kører telefonen på opladeren.</string>
+    <string name="zeroone_charge_bypass_text">Batteriet hviler på sit niveau, og telefonen kører på opladeren. Godt til spil.</string>
+    <string name="zeroone_charge_limit">Oplad til</string>
+    <string name="zeroone_charge_failed">Opladningstilstanden kunne ikke ændres</string>
 </resources>

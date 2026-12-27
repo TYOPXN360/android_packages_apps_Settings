@@ -131,4 +131,33 @@
             }</string>
     <string name="pulse_important_only_title">Jen důležitá oznámení</string>
     <string name="pulse_important_only_summary">Zapínat obrazovku jen kvůli lidem, hovorům, budíkům a připomenutím</string>
+    <string name="zeroone_home_good">Vše v pořádku</string>
+    <plurals name="zeroone_home_needs">
+        <item quantity="one">%d věc vás potřebuje</item>
+        <item quantity="few">%d věci vás potřebují</item>
+        <item quantity="many">%d věci vás potřebuje</item>
+        <item quantity="other">%d věcí vás potřebuje</item>
+    </plurals>
+    <string name="zeroone_home_needs_title">Potřebuje vás</string>
+    <string name="zeroone_home_device">Zařízení</string>
+    <string name="zeroone_home_personal">Osobní</string>
+    <string name="zeroone_home_safety">Bezpečí</string>
+    <string name="zeroone_home_hub">Vzhled systému, Play Integrity, animace při spuštění</string>
+    <string name="zeroone_home_current">Systém je aktuální</string>
+    <string name="zeroone_home_patch">Oprava zabezpečení %1$s</string>
+    <string name="zeroone_home_hot_charge">Při nabíjení se zahřál</string>
+    <string name="zeroone_home_as_list">Zobrazit jako seznam</string>
+    <string name="zeroone_home_as_tiles">Zobrazit jako dlaždice</string>
+    <string name="zeroone_about_owner">Jen pro vás</string>
+    <string name="zeroone_about_copy_text">Pro hlášení chyby, bez vašeho čísla a IMEI</string>
+    <string name="zeroone_battery_day">Posledních 24 hodin</string>
+    <string name="zeroone_battery_charging">Nabíjení</string>
+    <string name="zeroone_battery_records">Záznamy</string>
+    <string name="zeroone_charge_smart">Chytré</string>
+    <string name="zeroone_charge_bypass">Bypass</string>
+    <string name="zeroone_charge_off_text" formatted="false">Nabíjí normálně do 100%.</string>
+    <string name="zeroone_charge_smart_text">Nabíjí do %1$d%%, pak telefon běží z nabíječky.</string>
+    <string name="zeroone_charge_bypass_text">Baterie zůstává na své úrovni a telefon běží z nabíječky. Vhodné pro hraní.</string>
+    <string name="zeroone_charge_limit">Nabíjet do</string>
+    <string name="zeroone_charge_failed">Režim nabíjení se nepodařilo změnit</string>
 </resources>

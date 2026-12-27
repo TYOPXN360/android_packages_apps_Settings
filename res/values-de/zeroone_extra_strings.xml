@@ -456,4 +456,31 @@ Die Funktion „Glasklare Anrufe“ ist bei der WLAN-Telefonie und in den meiste
     <string name="app_lock_options_summary">Sperrverhalten, automatische Abfrage und eigene PIN oder eigenes Muster</string>
     <string name="pulse_important_only_title">Nur wichtige Benachrichtigungen</string>
     <string name="pulse_important_only_summary">Bildschirm nur für Personen, Anrufe, Wecker und Erinnerungen einschalten</string>
+    <string name="zeroone_home_good">Alles in Ordnung</string>
+    <plurals name="zeroone_home_needs">
+        <item quantity="one">%d Sache braucht dich</item>
+        <item quantity="other">%d Sachen brauchen dich</item>
+    </plurals>
+    <string name="zeroone_home_needs_title">Braucht dich</string>
+    <string name="zeroone_home_device">Gerät</string>
+    <string name="zeroone_home_personal">Persönlich</string>
+    <string name="zeroone_home_safety">Sicherheit</string>
+    <string name="zeroone_home_hub">Systemdesign, Play Integrity, Startanimation</string>
+    <string name="zeroone_home_current">System ist aktuell</string>
+    <string name="zeroone_home_patch">Sicherheitspatch %1$s</string>
+    <string name="zeroone_home_hot_charge">Beim Laden heiß geworden</string>
+    <string name="zeroone_home_as_list">Als Liste zeigen</string>
+    <string name="zeroone_home_as_tiles">Als Kacheln zeigen</string>
+    <string name="zeroone_about_owner">Nur für dich</string>
+    <string name="zeroone_about_copy_text">Für einen Fehlerbericht, ohne deine Nummer und IMEI</string>
+    <string name="zeroone_battery_day">Letzte 24 Stunden</string>
+    <string name="zeroone_battery_charging">Laden</string>
+    <string name="zeroone_battery_records">Aufzeichnungen</string>
+    <string name="zeroone_charge_smart">Smart</string>
+    <string name="zeroone_charge_bypass">Bypass</string>
+    <string name="zeroone_charge_off_text" formatted="false">Lädt normal bis 100%.</string>
+    <string name="zeroone_charge_smart_text">Lädt bis %1$d%%, danach läuft das Telefon über das Ladegerät.</string>
+    <string name="zeroone_charge_bypass_text">Der Akku bleibt auf seinem Stand und das Telefon läuft über das Ladegerät. Gut zum Spielen.</string>
+    <string name="zeroone_charge_limit">Laden bis</string>
+    <string name="zeroone_charge_failed">Lademodus konnte nicht geändert werden</string>
 </resources>

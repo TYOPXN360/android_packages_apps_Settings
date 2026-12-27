@@ -112,4 +112,31 @@
     <string name="display_engine_default">Standard</string>
     <string name="pulse_important_only_title">Endast viktiga aviseringar</string>
     <string name="pulse_important_only_summary">Slå bara på skärmen för personer, samtal, alarm och påminnelser</string>
+    <string name="zeroone_home_good">Allt är bra</string>
+    <plurals name="zeroone_home_needs">
+        <item quantity="one">%d sak behöver dig</item>
+        <item quantity="other">%d saker behöver dig</item>
+    </plurals>
+    <string name="zeroone_home_needs_title">Behöver dig</string>
+    <string name="zeroone_home_device">Enhet</string>
+    <string name="zeroone_home_personal">Personligt</string>
+    <string name="zeroone_home_safety">Säkerhet</string>
+    <string name="zeroone_home_hub">Systemets utseende, Play Integrity, startanimation</string>
+    <string name="zeroone_home_current">Systemet är uppdaterat</string>
+    <string name="zeroone_home_patch">Säkerhetskorrigering %1$s</string>
+    <string name="zeroone_home_hot_charge">Blev varm vid laddning</string>
+    <string name="zeroone_home_as_list">Visa som lista</string>
+    <string name="zeroone_home_as_tiles">Visa som rutor</string>
+    <string name="zeroone_about_owner">Bara för dig</string>
+    <string name="zeroone_about_copy_text">För en felrapport, utan ditt nummer och IMEI</string>
+    <string name="zeroone_battery_day">Senaste 24 timmarna</string>
+    <string name="zeroone_battery_charging">Laddning</string>
+    <string name="zeroone_battery_records">Loggar</string>
+    <string name="zeroone_charge_smart">Smart</string>
+    <string name="zeroone_charge_bypass">Bypass</string>
+    <string name="zeroone_charge_off_text" formatted="false">Laddar normalt till 100%.</string>
+    <string name="zeroone_charge_smart_text">Laddar till %1$d%%, sedan drivs telefonen av laddaren.</string>
+    <string name="zeroone_charge_bypass_text">Batteriet vilar på sin nivå och telefonen drivs av laddaren. Bra för spel.</string>
+    <string name="zeroone_charge_limit">Ladda till</string>
+    <string name="zeroone_charge_failed">Laddningsläget kunde inte ändras</string>
 </resources>

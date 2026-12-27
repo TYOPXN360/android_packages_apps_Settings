@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: 2026 Fakhri Adi Saputra
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <!-- The same grounds as rememberGrounds() of ZeroOneExpressiveUI: a page and the rows on it -->
+    <color name="zeroone_page">@color/settingslib_materialColorSurfaceContainerLowest</color>
+    <color name="zeroone_row">@color/settingslib_materialColorSurfaceContainer</color>
+</resources>

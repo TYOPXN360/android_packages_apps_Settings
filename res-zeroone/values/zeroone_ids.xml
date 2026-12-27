@@ -7,5 +7,7 @@
     <item type="id" name="zeroone_tag_orig_title_state" />
     <item type="id" name="zeroone_tag_orig_icon_state" />
     <item type="id" name="zeroone_tag_nav_styled" />
-    <item type="id" name="zeroone_tag_bento_state" />
+    <item type="id" name="zeroone_tag_field" />
+    <item type="id" name="zeroone_home" />
+    <item type="id" name="zeroone_tag_home_state" />
 </resources>

@@ -160,4 +160,31 @@
             }</string>
     <string name="pulse_important_only_title">Само важни известия</string>
     <string name="pulse_important_only_summary">Екранът се включва само за хора, обаждания, аларми и напомняния</string>
+    <string name="zeroone_home_good">Всичко е наред</string>
+    <plurals name="zeroone_home_needs">
+        <item quantity="one">%d нещо се нуждае от вас</item>
+        <item quantity="other">%d неща се нуждаят от вас</item>
+    </plurals>
+    <string name="zeroone_home_needs_title">Нуждае се от вас</string>
+    <string name="zeroone_home_device">Устройство</string>
+    <string name="zeroone_home_personal">Лични</string>
+    <string name="zeroone_home_safety">Безопасност</string>
+    <string name="zeroone_home_hub">Облик на системата, Play Integrity, анимация при стартиране</string>
+    <string name="zeroone_home_current">Системата е актуална</string>
+    <string name="zeroone_home_patch">Корекция за сигурност %1$s</string>
+    <string name="zeroone_home_hot_charge">Загря при зареждане</string>
+    <string name="zeroone_home_as_list">Показване като списък</string>
+    <string name="zeroone_home_as_tiles">Показване като плочки</string>
+    <string name="zeroone_about_owner">Само за вас</string>
+    <string name="zeroone_about_copy_text">За доклад за грешка, без номера ви и IMEI</string>
+    <string name="zeroone_battery_day">Последните 24 часа</string>
+    <string name="zeroone_battery_charging">Зареждане</string>
+    <string name="zeroone_battery_records">Записи</string>
+    <string name="zeroone_charge_smart">Умен</string>
+    <string name="zeroone_charge_bypass">Байпас</string>
+    <string name="zeroone_charge_off_text" formatted="false">Зарежда нормално до 100%.</string>
+    <string name="zeroone_charge_smart_text">Зарежда до %1$d%%, след това телефонът работи от зарядното.</string>
+    <string name="zeroone_charge_bypass_text">Батерията стои на нивото си, а телефонът работи от зарядното. Подходящо за игри.</string>
+    <string name="zeroone_charge_limit">Зареждане до</string>
+    <string name="zeroone_charge_failed">Режимът на зареждане не бе променен</string>
 </resources>

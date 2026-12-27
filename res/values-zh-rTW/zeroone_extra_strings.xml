@@ -304,7 +304,6 @@
     <!-- Running services - Background processes tab -->
     <string name="background_processes_settings_title">背景程式</string>
 
-    <!-- Security dialog -->
     <!-- DO NOT TRANSLATE -->
     <string name="aosp_security_bulletin_url" translatable="false" />
 
@@ -502,4 +501,30 @@
     <string name="app_lock_options_summary">重新鎖定方式、自動驗證提示，以及獨立 PIN 碼或圖案</string>
     <string name="pulse_important_only_title">僅限重要通知</string>
     <string name="pulse_important_only_summary">只在有對話、來電、鬧鐘和提醒時亮起螢幕</string>
+    <string name="zeroone_home_good">一切正常</string>
+    <plurals name="zeroone_home_needs">
+        <item quantity="other">有 %d 項需要您處理</item>
+    </plurals>
+    <string name="zeroone_home_needs_title">需要處理</string>
+    <string name="zeroone_home_device">裝置</string>
+    <string name="zeroone_home_personal">個人</string>
+    <string name="zeroone_home_safety">安全</string>
+    <string name="zeroone_home_hub">系統外觀、Play Integrity、開機動畫</string>
+    <string name="zeroone_home_current">系統已是最新版本</string>
+    <string name="zeroone_home_patch">安全性修補程式 %1$s</string>
+    <string name="zeroone_home_hot_charge">充電時溫度過高</string>
+    <string name="zeroone_home_as_list">以清單顯示</string>
+    <string name="zeroone_home_as_tiles">以圖塊顯示</string>
+    <string name="zeroone_about_owner">僅供您查看</string>
+    <string name="zeroone_about_copy_text">用於錯誤報告，不含電話號碼和 IMEI</string>
+    <string name="zeroone_battery_day">過去 24 小時</string>
+    <string name="zeroone_battery_charging">充電</string>
+    <string name="zeroone_battery_records">記錄</string>
+    <string name="zeroone_charge_smart">智慧</string>
+    <string name="zeroone_charge_bypass">旁路</string>
+    <string name="zeroone_charge_off_text" formatted="false">正常充電至 100%。</string>
+    <string name="zeroone_charge_smart_text">充電至 %1$d%%，之後手機由充電器供電。</string>
+    <string name="zeroone_charge_bypass_text">電池維持目前電量，手機由充電器供電。適合玩遊戲。</string>
+    <string name="zeroone_charge_limit">充電上限</string>
+    <string name="zeroone_charge_failed">無法變更充電模式</string>
 </resources>

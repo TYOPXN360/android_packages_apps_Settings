@@ -163,4 +163,30 @@
             }</string>
     <string name="pulse_important_only_title">Chỉ thông báo quan trọng</string>
     <string name="pulse_important_only_summary">Chỉ bật màn hình cho người, cuộc gọi, chuông báo và lời nhắc</string>
+    <string name="zeroone_home_good">Mọi thứ đều ổn</string>
+    <plurals name="zeroone_home_needs">
+        <item quantity="other">%d việc cần bạn xem</item>
+    </plurals>
+    <string name="zeroone_home_needs_title">Cần bạn xem</string>
+    <string name="zeroone_home_device">Thiết bị</string>
+    <string name="zeroone_home_personal">Cá nhân</string>
+    <string name="zeroone_home_safety">An toàn</string>
+    <string name="zeroone_home_hub">Giao diện hệ thống, Play Integrity, hoạt ảnh khởi động</string>
+    <string name="zeroone_home_current">Hệ thống đã cập nhật</string>
+    <string name="zeroone_home_patch">Bản vá bảo mật %1$s</string>
+    <string name="zeroone_home_hot_charge">Máy nóng khi sạc</string>
+    <string name="zeroone_home_as_list">Hiện dạng danh sách</string>
+    <string name="zeroone_home_as_tiles">Hiện dạng ô</string>
+    <string name="zeroone_about_owner">Chỉ dành cho bạn</string>
+    <string name="zeroone_about_copy_text">Để báo lỗi, không kèm số điện thoại và IMEI</string>
+    <string name="zeroone_battery_day">24 giờ qua</string>
+    <string name="zeroone_battery_charging">Sạc</string>
+    <string name="zeroone_battery_records">Bản ghi</string>
+    <string name="zeroone_charge_smart">Thông minh</string>
+    <string name="zeroone_charge_bypass">Bypass</string>
+    <string name="zeroone_charge_off_text" formatted="false">Sạc bình thường đến 100%.</string>
+    <string name="zeroone_charge_smart_text">Sạc đến %1$d%%, sau đó điện thoại chạy bằng bộ sạc.</string>
+    <string name="zeroone_charge_bypass_text">Pin giữ nguyên mức và điện thoại chạy bằng bộ sạc. Phù hợp khi chơi game.</string>
+    <string name="zeroone_charge_limit">Sạc đến</string>
+    <string name="zeroone_charge_failed">Không đổi được chế độ sạc</string>
 </resources>

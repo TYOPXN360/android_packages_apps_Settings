@@ -53,7 +53,8 @@ public class BatteryHeaderTextPreference extends Preference implements GroupSect
         }
     }
 
-    void setText(@Nullable CharSequence text) {
+    /** Shows the given text; {@code BatteryFieldPreference} draws it in its own way. */
+    public void setText(@Nullable CharSequence text) {
         mText = text;
         notifyChanged();
     }

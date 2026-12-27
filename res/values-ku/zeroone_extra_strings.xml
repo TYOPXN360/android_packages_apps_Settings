@@ -39,4 +39,31 @@
     <string name="display_engine_default">Destçûnî</string>
     <string name="pulse_important_only_title">Tenê agahdariyên girîng</string>
     <string name="pulse_important_only_summary">Ekranê tenê ji bo kes, bang, alarm û bibîrxistinan veke</string>
+    <string name="zeroone_home_good">Her tişt baş e</string>
+    <plurals name="zeroone_home_needs">
+        <item quantity="one">%d tişt li benda te ye</item>
+        <item quantity="other">%d tişt li benda te ne</item>
+    </plurals>
+    <string name="zeroone_home_needs_title">Li benda te</string>
+    <string name="zeroone_home_device">Cîhaz</string>
+    <string name="zeroone_home_personal">Kesane</string>
+    <string name="zeroone_home_safety">Ewlehî</string>
+    <string name="zeroone_home_hub">Xuyabûna pergalê, Play Integrity, anîmasyona destpêkê</string>
+    <string name="zeroone_home_current">Pergal rojane ye</string>
+    <string name="zeroone_home_patch">Pîneya ewlehiyê %1$s</string>
+    <string name="zeroone_home_hot_charge">Di şarjê de germ bû</string>
+    <string name="zeroone_home_as_list">Wek lîste nîşan bide</string>
+    <string name="zeroone_home_as_tiles">Wek qutî nîşan bide</string>
+    <string name="zeroone_about_owner">Tenê ji bo te</string>
+    <string name="zeroone_about_copy_text">Ji bo rapora çewtiyê, bê hejmar û IMEI ya te</string>
+    <string name="zeroone_battery_day">24 saetên dawî</string>
+    <string name="zeroone_battery_charging">Şarjkirin</string>
+    <string name="zeroone_battery_records">Tomar</string>
+    <string name="zeroone_charge_smart">Jîr</string>
+    <string name="zeroone_charge_bypass">Bypass</string>
+    <string name="zeroone_charge_off_text" formatted="false">Bi awayekî asayî heta 100% şarj dike.</string>
+    <string name="zeroone_charge_smart_text">Heta %1$d%% şarj dike, paşê telefon ji şarjkerê dixebite.</string>
+    <string name="zeroone_charge_bypass_text">Batarî di asta xwe de dimîne û telefon ji şarjkerê dixebite. Ji bo lîstikan baş e.</string>
+    <string name="zeroone_charge_limit">Şarj bike heta</string>
+    <string name="zeroone_charge_failed">Moda şarjê nehat guhertin</string>
 </resources>

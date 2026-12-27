@@ -84,4 +84,31 @@
     <string name="display_engine_default">ডিফল্ট</string>
     <string name="pulse_important_only_title">শুধু গুরুত্বপূর্ণ বিজ্ঞপ্তি</string>
     <string name="pulse_important_only_summary">শুধু মানুষ, কল, অ্যালার্ম ও রিমাইন্ডারের জন্য স্ক্রিন চালু হবে</string>
+    <string name="zeroone_home_good">সব ঠিক আছে</string>
+    <plurals name="zeroone_home_needs">
+        <item quantity="one">%dটি বিষয় আপনার অপেক্ষায়</item>
+        <item quantity="other">%dটি বিষয় আপনার অপেক্ষায়</item>
+    </plurals>
+    <string name="zeroone_home_needs_title">আপনাকে দরকার</string>
+    <string name="zeroone_home_device">ডিভাইস</string>
+    <string name="zeroone_home_personal">ব্যক্তিগত</string>
+    <string name="zeroone_home_safety">সুরক্ষা</string>
+    <string name="zeroone_home_hub">সিস্টেমের চেহারা, Play Integrity, বুট অ্যানিমেশন</string>
+    <string name="zeroone_home_current">সিস্টেম আপ টু ডেট</string>
+    <string name="zeroone_home_patch">নিরাপত্তা প্যাচ %1$s</string>
+    <string name="zeroone_home_hot_charge">চার্জিংয়ের সময় গরম হয়েছিল</string>
+    <string name="zeroone_home_as_list">তালিকা হিসেবে দেখান</string>
+    <string name="zeroone_home_as_tiles">টাইল হিসেবে দেখান</string>
+    <string name="zeroone_about_owner">শুধু আপনার জন্য</string>
+    <string name="zeroone_about_copy_text">বাগ রিপোর্টের জন্য, আপনার নম্বর বা IMEI ছাড়া</string>
+    <string name="zeroone_battery_day">গত ২৪ ঘণ্টা</string>
+    <string name="zeroone_battery_charging">চার্জিং</string>
+    <string name="zeroone_battery_records">রেকর্ড</string>
+    <string name="zeroone_charge_smart">স্মার্ট</string>
+    <string name="zeroone_charge_bypass">বাইপাস</string>
+    <string name="zeroone_charge_off_text" formatted="false">স্বাভাবিকভাবে 100% পর্যন্ত চার্জ হয়।</string>
+    <string name="zeroone_charge_smart_text">%1$d%% পর্যন্ত চার্জ হয়, তারপর ফোন চার্জার থেকে চলে।</string>
+    <string name="zeroone_charge_bypass_text">ব্যাটারি নিজের স্তরে থাকে, ফোন চার্জার থেকে চলে। গেমিংয়ের জন্য ভালো।</string>
+    <string name="zeroone_charge_limit">চার্জের সীমা</string>
+    <string name="zeroone_charge_failed">চার্জিং মোড বদলানো যায়নি</string>
 </resources>

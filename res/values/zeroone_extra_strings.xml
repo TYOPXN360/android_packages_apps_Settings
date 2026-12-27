@@ -292,7 +292,6 @@
     <!-- Running services - Background processes tab -->
     <string name="background_processes_settings_title">Background processes</string>
 
-    <!-- Security dialog -->
     <!-- DO NOT TRANSLATE -->
     <string name="aosp_security_bulletin_url" translatable="false" />
 
@@ -526,36 +525,18 @@
     <string name="notification_summarization_model_summary">Download, update or delete the model that writes summaries</string>
 
     <!-- About phone Bento redesign -->
-    <string name="about_bento_metric_android">Android</string>
-    <string name="about_bento_metric_codename">Codename</string>
-    <string name="about_bento_metric_build_type">Release</string>
-    <string name="about_bento_tap_to_rename">Tap to rename device</string>
-    <string name="about_bento_storage_used">%1$s used of %2$s GB</string>
     <string name="about_bento_section_hardware">Hardware Specs</string>
     <string name="about_bento_spec_processor">Processor</string>
     <string name="about_bento_spec_memory">Memory</string>
     <string name="about_bento_spec_battery">Battery</string>
     <string name="about_bento_spec_display">Display</string>
     <string name="about_bento_ram_value">%1$d GB RAM</string>
-    <string name="about_bento_rom_value">%1$s GB Storage</string>
     <string name="about_bento_battery_value">%1$d mAh</string>
-    <string name="about_bento_refresh_rate">%1$d Hz</string>
-    <string name="about_bento_section_software">Software &amp; Security</string>
-    <string name="about_bento_section_details">Details &amp; Tools</string>
-    <string name="about_bento_more_info_summary">SIM status, IMEI, IP &amp; MAC, uptime, legal</string>
-    <string name="about_bento_hardware_summary">Model, serial number, hardware details</string>
     <string name="about_bento_copy_summary_title">Copy device summary</string>
-    <string name="about_bento_copy_summary_subtitle">Copy ROM, build, kernel, and hardware info</string>
-    <string name="about_bento_kernel_tap_hint">Tap to toggle full kernel string, hold to copy</string>
-    <string name="about_bento_dev_enabled_badge">Dev</string>
     <string name="about_bento_official_badge">Official</string>
     <string name="about_bento_rename_error">Enter a valid device name</string>
     <string name="about_bento_maintainer_title">Maintainer</string>
     <string name="about_bento_vendor_patch_suffix">Vendor %1$s</string>
-    <string name="about_bento_metric_patch">Patch</string>
-    <string name="about_bento_metric_kernel">Kernel</string>
-    <string name="about_bento_battery_rated">Rated capacity</string>
-    <string name="about_bento_storage_of">of %1$s</string>
     <string name="about_bento_section_software_short">Software</string>
     <string name="about_bento_section_more">More</string>
     <string name="about_bento_status_title">Status</string>
@@ -567,4 +548,32 @@
     <string name="app_lock_options_summary">Relock behavior, automatic prompt and a separate PIN or pattern</string>
     <string name="pulse_important_only_title">Important notifications only</string>
     <string name="pulse_important_only_summary">Turn on the screen only for people, calls, alarms and reminders</string>
+    <!-- Home, About and Battery pages -->
+    <string name="zeroone_home_good">All good</string>
+    <plurals name="zeroone_home_needs">
+        <item quantity="one">%d thing needs you</item>
+        <item quantity="other">%d things need you</item>
+    </plurals>
+    <string name="zeroone_home_needs_title">Needs you</string>
+    <string name="zeroone_home_device">Device</string>
+    <string name="zeroone_home_personal">Personal</string>
+    <string name="zeroone_home_safety">Safety</string>
+    <string name="zeroone_home_hub">System look, Play Integrity, boot animation</string>
+    <string name="zeroone_home_current">System up to date</string>
+    <string name="zeroone_home_patch">Security patch %1$s</string>
+    <string name="zeroone_home_hot_charge">Charging got hot</string>
+    <string name="zeroone_home_as_list">Show as a list</string>
+    <string name="zeroone_home_as_tiles">Show as tiles</string>
+    <string name="zeroone_about_owner">Only for you</string>
+    <string name="zeroone_about_copy_text">For a bug report, without your number or IMEI</string>
+    <string name="zeroone_battery_day">Last 24 hours</string>
+    <string name="zeroone_battery_charging">Charging</string>
+    <string name="zeroone_battery_records">Records</string>
+    <string name="zeroone_charge_smart">Smart</string>
+    <string name="zeroone_charge_bypass">Bypass</string>
+    <string name="zeroone_charge_off_text" formatted="false">Charges normally to 100%.</string>
+    <string name="zeroone_charge_smart_text">Charges to %1$d%%, then the phone runs from the charger.</string>
+    <string name="zeroone_charge_bypass_text">The battery rests at its level and the phone runs from the charger. Good for gaming.</string>
+    <string name="zeroone_charge_limit">Charge up to</string>
+    <string name="zeroone_charge_failed">Could not change the charging mode</string>
 </resources>

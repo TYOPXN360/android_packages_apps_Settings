@@ -149,4 +149,31 @@
     <string name="app_lock_options_summary">Bloqueo automático, solicitud automática y PIN o patrón independiente</string>
     <string name="pulse_important_only_title">Solo notificaciones importantes</string>
     <string name="pulse_important_only_summary">Encender la pantalla solo para personas, llamadas, alarmas y recordatorios</string>
+    <string name="zeroone_home_good">Todo en orden</string>
+    <plurals name="zeroone_home_needs">
+        <item quantity="one">%d cosa te necesita</item>
+        <item quantity="other">%d cosas te necesitan</item>
+    </plurals>
+    <string name="zeroone_home_needs_title">Te necesita</string>
+    <string name="zeroone_home_device">Dispositivo</string>
+    <string name="zeroone_home_personal">Personal</string>
+    <string name="zeroone_home_safety">Seguridad</string>
+    <string name="zeroone_home_hub">Aspecto del sistema, Play Integrity, animación de arranque</string>
+    <string name="zeroone_home_current">Sistema actualizado</string>
+    <string name="zeroone_home_patch">Parche de seguridad %1$s</string>
+    <string name="zeroone_home_hot_charge">Se calentó al cargar</string>
+    <string name="zeroone_home_as_list">Mostrar como lista</string>
+    <string name="zeroone_home_as_tiles">Mostrar como mosaicos</string>
+    <string name="zeroone_about_owner">Solo para ti</string>
+    <string name="zeroone_about_copy_text">Para un informe de errores, sin tu número ni el IMEI</string>
+    <string name="zeroone_battery_day">Últimas 24 horas</string>
+    <string name="zeroone_battery_charging">Carga</string>
+    <string name="zeroone_battery_records">Registros</string>
+    <string name="zeroone_charge_smart">Inteligente</string>
+    <string name="zeroone_charge_bypass">Bypass</string>
+    <string name="zeroone_charge_off_text" formatted="false">Carga normalmente hasta el 100%.</string>
+    <string name="zeroone_charge_smart_text">Carga hasta el %1$d%% y después el teléfono funciona con el cargador.</string>
+    <string name="zeroone_charge_bypass_text">La batería se queda en su nivel y el teléfono funciona con el cargador. Ideal para jugar.</string>
+    <string name="zeroone_charge_limit">Cargar hasta</string>
+    <string name="zeroone_charge_failed">No se pudo cambiar el modo de carga</string>
 </resources>

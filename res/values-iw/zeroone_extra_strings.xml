@@ -112,4 +112,32 @@
     <string name="display_engine_default">ברירת מחדל</string>
     <string name="pulse_important_only_title">רק התראות חשובות</string>
     <string name="pulse_important_only_summary">הדלקת המסך רק עבור אנשים, שיחות, שעונים מעוררים ותזכורות</string>
+    <string name="zeroone_home_good">הכול תקין</string>
+    <plurals name="zeroone_home_needs">
+        <item quantity="one">דבר אחד צריך אותך</item>
+        <item quantity="two">%d דברים צריכים אותך</item>
+        <item quantity="other">%d דברים צריכים אותך</item>
+    </plurals>
+    <string name="zeroone_home_needs_title">צריך אותך</string>
+    <string name="zeroone_home_device">מכשיר</string>
+    <string name="zeroone_home_personal">אישי</string>
+    <string name="zeroone_home_safety">בטיחות</string>
+    <string name="zeroone_home_hub">מראה המערכת, Play Integrity, אנימציית הפעלה</string>
+    <string name="zeroone_home_current">המערכת מעודכנת</string>
+    <string name="zeroone_home_patch">תיקון אבטחה %1$s</string>
+    <string name="zeroone_home_hot_charge">התחמם בטעינה</string>
+    <string name="zeroone_home_as_list">הצגה כרשימה</string>
+    <string name="zeroone_home_as_tiles">הצגה כאריחים</string>
+    <string name="zeroone_about_owner">רק בשבילך</string>
+    <string name="zeroone_about_copy_text">לדוח על באג, בלי המספר וה-IMEI שלך</string>
+    <string name="zeroone_battery_day">24 השעות האחרונות</string>
+    <string name="zeroone_battery_charging">טעינה</string>
+    <string name="zeroone_battery_records">רישומים</string>
+    <string name="zeroone_charge_smart">חכם</string>
+    <string name="zeroone_charge_bypass">מעקף</string>
+    <string name="zeroone_charge_off_text" formatted="false">טעינה רגילה עד 100%.</string>
+    <string name="zeroone_charge_smart_text">טוען עד %1$d%%, ואז הטלפון פועל מהמטען.</string>
+    <string name="zeroone_charge_bypass_text">הסוללה נשארת ברמה שלה והטלפון פועל מהמטען. מתאים למשחקים.</string>
+    <string name="zeroone_charge_limit">טעינה עד</string>
+    <string name="zeroone_charge_failed">לא ניתן היה לשנות את מצב הטעינה</string>
 </resources>

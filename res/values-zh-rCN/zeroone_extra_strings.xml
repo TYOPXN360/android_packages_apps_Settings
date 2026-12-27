@@ -410,4 +410,30 @@
     <string name="app_lock_options_summary">重新锁定方式、自动验证提示以及独立 PIN 码或图案</string>
     <string name="pulse_important_only_title">仅限重要通知</string>
     <string name="pulse_important_only_summary">仅在有对话、来电、闹钟和提醒时亮屏</string>
+    <string name="zeroone_home_good">一切正常</string>
+    <plurals name="zeroone_home_needs">
+        <item quantity="other">有 %d 项需要您处理</item>
+    </plurals>
+    <string name="zeroone_home_needs_title">需要处理</string>
+    <string name="zeroone_home_device">设备</string>
+    <string name="zeroone_home_personal">个人</string>
+    <string name="zeroone_home_safety">安全</string>
+    <string name="zeroone_home_hub">系统外观、Play Integrity、开机动画</string>
+    <string name="zeroone_home_current">系统已是最新版本</string>
+    <string name="zeroone_home_patch">安全补丁 %1$s</string>
+    <string name="zeroone_home_hot_charge">充电时温度过高</string>
+    <string name="zeroone_home_as_list">以列表显示</string>
+    <string name="zeroone_home_as_tiles">以磁贴显示</string>
+    <string name="zeroone_about_owner">仅供您查看</string>
+    <string name="zeroone_about_copy_text">用于错误报告，不含手机号码和 IMEI</string>
+    <string name="zeroone_battery_day">过去 24 小时</string>
+    <string name="zeroone_battery_charging">充电</string>
+    <string name="zeroone_battery_records">记录</string>
+    <string name="zeroone_charge_smart">智能</string>
+    <string name="zeroone_charge_bypass">旁路</string>
+    <string name="zeroone_charge_off_text" formatted="false">正常充电至 100%。</string>
+    <string name="zeroone_charge_smart_text">充电至 %1$d%%，之后手机由充电器供电。</string>
+    <string name="zeroone_charge_bypass_text">电池保持当前电量，手机由充电器供电。适合玩游戏。</string>
+    <string name="zeroone_charge_limit">充电上限</string>
+    <string name="zeroone_charge_failed">无法更改充电模式</string>
 </resources>

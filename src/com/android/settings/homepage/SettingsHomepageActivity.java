@@ -408,6 +408,11 @@ public class SettingsHomepageActivity extends FragmentActivity implements
         WindowCompat.setDecorFitsSystemWindows(getWindow(), false);
         ViewCompat.setOnApplyWindowInsetsListener(findViewById(android.R.id.content),
                 (v, windowInsets) -> {
+                    if (org.zeroone.settings.ZeroOneHomepageEnhancer.ownsWindow(this)) {
+                        // Our page is drawn up to the edges and keeps clear of the bars itself.
+                        v.setPadding(0, 0, 0, 0);
+                        return windowInsets;
+                    }
                     Insets insets = windowInsets.getInsets(WindowInsetsCompat.Type.systemBars()
                             | WindowInsetsCompat.Type.displayCutout());
                     // Apply the insets paddings to the view.
@@ -440,6 +445,7 @@ public class SettingsHomepageActivity extends FragmentActivity implements
             mIsTwoPane = newTwoPaneState;
             updateHomepageBackground();
         }
+        org.zeroone.settings.ZeroOneHomepageEnhancer.updateMode(this);
         updateSplitLayout();
     }
 

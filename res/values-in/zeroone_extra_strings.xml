@@ -144,4 +144,30 @@
     <string name="app_lock_options_summary">Perilaku kunci ulang, prompt otomatis, dan PIN atau pola terpisah</string>
     <string name="pulse_important_only_title">Hanya notifikasi penting</string>
     <string name="pulse_important_only_summary">Nyalakan layar hanya untuk orang, panggilan, alarm, dan pengingat</string>
+    <string name="zeroone_home_good">Semua aman</string>
+    <plurals name="zeroone_home_needs">
+        <item quantity="other">%d hal perlu kamu cek</item>
+    </plurals>
+    <string name="zeroone_home_needs_title">Perlu kamu cek</string>
+    <string name="zeroone_home_device">Perangkat</string>
+    <string name="zeroone_home_personal">Pribadi</string>
+    <string name="zeroone_home_safety">Keamanan</string>
+    <string name="zeroone_home_hub">Tampilan sistem, Play Integrity, animasi boot</string>
+    <string name="zeroone_home_current">Sistem sudah terbaru</string>
+    <string name="zeroone_home_patch">Patch keamanan %1$s</string>
+    <string name="zeroone_home_hot_charge">HP panas saat diisi daya</string>
+    <string name="zeroone_home_as_list">Tampilkan sebagai daftar</string>
+    <string name="zeroone_home_as_tiles">Tampilkan sebagai kotak</string>
+    <string name="zeroone_about_owner">Hanya untuk kamu</string>
+    <string name="zeroone_about_copy_text">Untuk laporan bug, tanpa nomor telepon dan IMEI</string>
+    <string name="zeroone_battery_day">24 jam terakhir</string>
+    <string name="zeroone_battery_charging">Pengisian daya</string>
+    <string name="zeroone_battery_records">Catatan</string>
+    <string name="zeroone_charge_smart">Smart</string>
+    <string name="zeroone_charge_bypass">Bypass</string>
+    <string name="zeroone_charge_off_text" formatted="false">Mengisi normal sampai 100%.</string>
+    <string name="zeroone_charge_smart_text">Mengisi sampai %1$d%%, lalu HP berjalan dari charger.</string>
+    <string name="zeroone_charge_bypass_text">Baterai diam di levelnya dan HP berjalan dari charger. Cocok untuk main game.</string>
+    <string name="zeroone_charge_limit">Isi sampai</string>
+    <string name="zeroone_charge_failed">Gagal mengubah mode pengisian daya</string>
 </resources>

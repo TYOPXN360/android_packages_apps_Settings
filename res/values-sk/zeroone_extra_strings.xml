@@ -124,4 +124,33 @@
     <string name="display_engine_default">Predvolená</string>
     <string name="pulse_important_only_title">Iba dôležité upozornenia</string>
     <string name="pulse_important_only_summary">Zapínať obrazovku iba pre ľudí, hovory, budíky a pripomenutia</string>
+    <string name="zeroone_home_good">Všetko v poriadku</string>
+    <plurals name="zeroone_home_needs">
+        <item quantity="one">%d vec vás potrebuje</item>
+        <item quantity="few">%d veci vás potrebujú</item>
+        <item quantity="many">%d veci vás potrebuje</item>
+        <item quantity="other">%d vecí vás potrebuje</item>
+    </plurals>
+    <string name="zeroone_home_needs_title">Potrebuje vás</string>
+    <string name="zeroone_home_device">Zariadenie</string>
+    <string name="zeroone_home_personal">Osobné</string>
+    <string name="zeroone_home_safety">Bezpečie</string>
+    <string name="zeroone_home_hub">Vzhľad systému, Play Integrity, animácia pri spustení</string>
+    <string name="zeroone_home_current">Systém je aktuálny</string>
+    <string name="zeroone_home_patch">Bezpečnostná oprava %1$s</string>
+    <string name="zeroone_home_hot_charge">Pri nabíjaní sa zahrial</string>
+    <string name="zeroone_home_as_list">Zobraziť ako zoznam</string>
+    <string name="zeroone_home_as_tiles">Zobraziť ako dlaždice</string>
+    <string name="zeroone_about_owner">Len pre vás</string>
+    <string name="zeroone_about_copy_text">Na hlásenie chyby, bez vášho čísla a IMEI</string>
+    <string name="zeroone_battery_day">Posledných 24 hodín</string>
+    <string name="zeroone_battery_charging">Nabíjanie</string>
+    <string name="zeroone_battery_records">Záznamy</string>
+    <string name="zeroone_charge_smart">Inteligentné</string>
+    <string name="zeroone_charge_bypass">Bypass</string>
+    <string name="zeroone_charge_off_text" formatted="false">Nabíja normálne do 100%.</string>
+    <string name="zeroone_charge_smart_text">Nabíja do %1$d%%, potom telefón beží z nabíjačky.</string>
+    <string name="zeroone_charge_bypass_text">Batéria zostáva na svojej úrovni a telefón beží z nabíjačky. Vhodné na hranie.</string>
+    <string name="zeroone_charge_limit">Nabíjať do</string>
+    <string name="zeroone_charge_failed">Režim nabíjania sa nepodarilo zmeniť</string>
 </resources>

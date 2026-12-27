@@ -110,4 +110,33 @@
     <string name="display_engine_default">Privzeta</string>
     <string name="pulse_important_only_title">Samo pomembna obvestila</string>
     <string name="pulse_important_only_summary">Zaslon se vklopi samo za osebe, klice, alarme in opomnike</string>
+    <string name="zeroone_home_good">Vse je v redu</string>
+    <plurals name="zeroone_home_needs">
+        <item quantity="one">%d stvar vas potrebuje</item>
+        <item quantity="two">%d stvari vas potrebujeta</item>
+        <item quantity="few">%d stvari vas potrebujejo</item>
+        <item quantity="other">%d stvari vas potrebuje</item>
+    </plurals>
+    <string name="zeroone_home_needs_title">Potrebuje vas</string>
+    <string name="zeroone_home_device">Naprava</string>
+    <string name="zeroone_home_personal">Osebno</string>
+    <string name="zeroone_home_safety">Varnost</string>
+    <string name="zeroone_home_hub">Videz sistema, Play Integrity, zagonska animacija</string>
+    <string name="zeroone_home_current">Sistem je posodobljen</string>
+    <string name="zeroone_home_patch">Varnostni popravek %1$s</string>
+    <string name="zeroone_home_hot_charge">Med polnjenjem se je segrel</string>
+    <string name="zeroone_home_as_list">Pokaži kot seznam</string>
+    <string name="zeroone_home_as_tiles">Pokaži kot ploščice</string>
+    <string name="zeroone_about_owner">Samo za vas</string>
+    <string name="zeroone_about_copy_text">Za poročilo o napaki, brez vaše številke in IMEI-ja</string>
+    <string name="zeroone_battery_day">Zadnjih 24 ur</string>
+    <string name="zeroone_battery_charging">Polnjenje</string>
+    <string name="zeroone_battery_records">Zapisi</string>
+    <string name="zeroone_charge_smart">Pametno</string>
+    <string name="zeroone_charge_bypass">Obvod</string>
+    <string name="zeroone_charge_off_text" formatted="false">Polni običajno do 100%.</string>
+    <string name="zeroone_charge_smart_text">Polni do %1$d%%, nato telefon deluje iz polnilnika.</string>
+    <string name="zeroone_charge_bypass_text">Baterija ostane na svoji ravni, telefon pa deluje iz polnilnika. Primerno za igranje.</string>
+    <string name="zeroone_charge_limit">Polni do</string>
+    <string name="zeroone_charge_failed">Načina polnjenja ni bilo mogoče spremeniti</string>
 </resources>

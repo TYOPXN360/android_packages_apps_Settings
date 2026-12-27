@@ -144,4 +144,31 @@
             }</string>
     <string name="pulse_important_only_title">Alleen belangrijke meldingen</string>
     <string name="pulse_important_only_summary">Zet het scherm alleen aan voor mensen, oproepen, wekkers en herinneringen</string>
+    <string name="zeroone_home_good">Alles in orde</string>
+    <plurals name="zeroone_home_needs">
+        <item quantity="one">%d ding heeft je nodig</item>
+        <item quantity="other">%d dingen hebben je nodig</item>
+    </plurals>
+    <string name="zeroone_home_needs_title">Heeft je nodig</string>
+    <string name="zeroone_home_device">Apparaat</string>
+    <string name="zeroone_home_personal">Persoonlijk</string>
+    <string name="zeroone_home_safety">Veiligheid</string>
+    <string name="zeroone_home_hub">Uiterlijk van het systeem, Play Integrity, opstartanimatie</string>
+    <string name="zeroone_home_current">Systeem is up-to-date</string>
+    <string name="zeroone_home_patch">Beveiligingspatch %1$s</string>
+    <string name="zeroone_home_hot_charge">Werd heet tijdens opladen</string>
+    <string name="zeroone_home_as_list">Als lijst tonen</string>
+    <string name="zeroone_home_as_tiles">Als tegels tonen</string>
+    <string name="zeroone_about_owner">Alleen voor jou</string>
+    <string name="zeroone_about_copy_text">Voor een bugrapport, zonder je nummer en IMEI</string>
+    <string name="zeroone_battery_day">Laatste 24 uur</string>
+    <string name="zeroone_battery_charging">Opladen</string>
+    <string name="zeroone_battery_records">Registraties</string>
+    <string name="zeroone_charge_smart">Slim</string>
+    <string name="zeroone_charge_bypass">Bypass</string>
+    <string name="zeroone_charge_off_text" formatted="false">Laadt normaal op tot 100%.</string>
+    <string name="zeroone_charge_smart_text">Laadt op tot %1$d%%, daarna werkt de telefoon op de oplader.</string>
+    <string name="zeroone_charge_bypass_text">De batterij blijft op zijn niveau en de telefoon werkt op de oplader. Goed voor gamen.</string>
+    <string name="zeroone_charge_limit">Opladen tot</string>
+    <string name="zeroone_charge_failed">Kan de oplaadmodus niet wijzigen</string>
 </resources>
