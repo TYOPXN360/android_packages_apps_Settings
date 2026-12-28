@@ -168,4 +168,6 @@
     <string name="zeroone_charge_bypass_text">배터리는 현재 잔량을 유지하고 충전기 전원으로 작동합니다. 게임할 때 좋습니다.</string>
     <string name="zeroone_charge_limit">충전 한도</string>
     <string name="zeroone_charge_failed">충전 모드를 변경할 수 없습니다</string>
+    <string name="zeroone_app_rules_title">앱 규칙</string>
+    <string name="zeroone_app_rules_summary">네트워크, 센서, 자동 시작, 화면 재생 빈도</string>
 </resources>

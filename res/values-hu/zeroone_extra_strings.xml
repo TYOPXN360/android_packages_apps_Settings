@@ -173,4 +173,6 @@
     <string name="zeroone_charge_bypass_text">Az akkumulátor a szintjén marad, a telefon a töltőről működik. Játékhoz jó.</string>
     <string name="zeroone_charge_limit">Töltés eddig</string>
     <string name="zeroone_charge_failed">A töltési mód nem változott meg</string>
+    <string name="zeroone_app_rules_title">Alkalmazásszabályok</string>
+    <string name="zeroone_app_rules_summary">Hálózat, érzékelők, automatikus indítás, képfrissítési gyakoriság</string>
 </resources>

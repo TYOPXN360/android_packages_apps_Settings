@@ -142,4 +142,6 @@
     <string name="zeroone_charge_bypass_text">Η μπαταρία μένει στο επίπεδό της και το τηλέφωνο λειτουργεί από τον φορτιστή. Ιδανικό για παιχνίδια.</string>
     <string name="zeroone_charge_limit">Φόρτιση έως</string>
     <string name="zeroone_charge_failed">Δεν ήταν δυνατή η αλλαγή της φόρτισης</string>
+    <string name="zeroone_app_rules_title">Κανόνες εφαρμογής</string>
+    <string name="zeroone_app_rules_summary">Δίκτυο, αισθητήρες, αυτόματη εκκίνηση, ρυθμός ανανέωσης</string>
 </resources>

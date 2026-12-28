@@ -117,4 +117,6 @@
     <string name="zeroone_charge_bypass_text">Akku pysyy tasollaan ja puhelin toimii laturilla. Sopii pelaamiseen.</string>
     <string name="zeroone_charge_limit">Lataa enintään</string>
     <string name="zeroone_charge_failed">Lataustilaa ei voitu muuttaa</string>
+    <string name="zeroone_app_rules_title">Sovelluksen säännöt</string>
+    <string name="zeroone_app_rules_summary">Verkko, anturit, automaattinen käynnistys, virkistystaajuus</string>
 </resources>

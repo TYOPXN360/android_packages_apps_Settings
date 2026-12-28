@@ -175,4 +175,6 @@
     <string name="zeroone_charge_bypass_text">Батарея остаётся на своём уровне, телефон работает от зарядного устройства. Подходит для игр.</string>
     <string name="zeroone_charge_limit">Заряжать до</string>
     <string name="zeroone_charge_failed">Не удалось изменить режим зарядки</string>
+    <string name="zeroone_app_rules_title">Правила приложения</string>
+    <string name="zeroone_app_rules_summary">Сеть, датчики, автозапуск, частота обновления</string>
 </resources>

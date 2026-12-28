@@ -173,4 +173,6 @@
     <string name="zeroone_charge_bypass_text">Pil seviyesinde kalır ve telefon şarj cihazından çalışır. Oyun için uygundur.</string>
     <string name="zeroone_charge_limit">Şarj sınırı</string>
     <string name="zeroone_charge_failed">Şarj modu değiştirilemedi</string>
+    <string name="zeroone_app_rules_title">Uygulama kuralları</string>
+    <string name="zeroone_app_rules_summary">Ağ, sensörler, otomatik başlatma, yenileme hızı</string>
 </resources>

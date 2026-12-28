@@ -168,4 +168,6 @@
     <string name="zeroone_charge_bypass_text">La batterie reste à son niveau et le téléphone fonctionne sur le chargeur. Idéal pour jouer.</string>
     <string name="zeroone_charge_limit">Charger jusqu\'à</string>
     <string name="zeroone_charge_failed">Impossible de changer le mode de charge</string>
+    <string name="zeroone_app_rules_title">Règles de l\'application</string>
+    <string name="zeroone_app_rules_summary">Réseau, capteurs, démarrage automatique, fréquence d\'actualisation</string>
 </resources>

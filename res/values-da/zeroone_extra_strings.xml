@@ -85,4 +85,6 @@
     <string name="zeroone_charge_bypass_text">Batteriet hviler på sit niveau, og telefonen kører på opladeren. Godt til spil.</string>
     <string name="zeroone_charge_limit">Oplad til</string>
     <string name="zeroone_charge_failed">Opladningstilstanden kunne ikke ændres</string>
+    <string name="zeroone_app_rules_title">Appregler</string>
+    <string name="zeroone_app_rules_summary">Netværk, sensorer, automatisk start, opdateringshastighed</string>
 </resources>

@@ -527,4 +527,6 @@
     <string name="zeroone_charge_bypass_text">電池維持目前電量，手機由充電器供電。適合玩遊戲。</string>
     <string name="zeroone_charge_limit">充電上限</string>
     <string name="zeroone_charge_failed">無法變更充電模式</string>
+    <string name="zeroone_app_rules_title">應用程式規則</string>
+    <string name="zeroone_app_rules_summary">網路、感應器、自動啟動、更新率</string>
 </resources>

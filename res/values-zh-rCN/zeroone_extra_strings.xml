@@ -436,4 +436,6 @@
     <string name="zeroone_charge_bypass_text">电池保持当前电量，手机由充电器供电。适合玩游戏。</string>
     <string name="zeroone_charge_limit">充电上限</string>
     <string name="zeroone_charge_failed">无法更改充电模式</string>
+    <string name="zeroone_app_rules_title">应用规则</string>
+    <string name="zeroone_app_rules_summary">网络、传感器、自启动、刷新率</string>
 </resources>

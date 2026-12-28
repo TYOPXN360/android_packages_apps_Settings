@@ -74,4 +74,6 @@
     <string name="zeroone_charge_bypass_text">பேட்டரி அதன் அளவிலேயே இருக்கும், ஃபோன் சார்ஜரில் இயங்கும். கேமிங்கிற்கு ஏற்றது.</string>
     <string name="zeroone_charge_limit">சார்ஜ் வரம்பு</string>
     <string name="zeroone_charge_failed">சார்ஜிங் பயன்முறையை மாற்ற முடியவில்லை</string>
+    <string name="zeroone_app_rules_title">ஆப்ஸ் விதிகள்</string>
+    <string name="zeroone_app_rules_summary">நெட்வொர்க், சென்சார்கள், தானியங்கு தொடக்கம், புதுப்பிப்பு வீதம்</string>
 </resources>

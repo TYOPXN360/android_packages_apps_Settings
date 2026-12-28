@@ -134,4 +134,6 @@
     <string name="zeroone_charge_bypass_text">Baterija ostaje na svojoj razini, a telefon radi s punjača. Dobro za igranje.</string>
     <string name="zeroone_charge_limit">Puni do</string>
     <string name="zeroone_charge_failed">Način punjenja nije promijenjen</string>
+    <string name="zeroone_app_rules_title">Pravila aplikacije</string>
+    <string name="zeroone_app_rules_summary">Mreža, senzori, automatsko pokretanje, brzina osvježavanja</string>
 </resources>

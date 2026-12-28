@@ -187,4 +187,6 @@
     <string name="zeroone_charge_bypass_text">Батерията стои на нивото си, а телефонът работи от зарядното. Подходящо за игри.</string>
     <string name="zeroone_charge_limit">Зареждане до</string>
     <string name="zeroone_charge_failed">Режимът на зареждане не бе променен</string>
+    <string name="zeroone_app_rules_title">Правила за приложението</string>
+    <string name="zeroone_app_rules_summary">Мрежа, сензори, автоматично стартиране, честота на опресняване</string>
 </resources>

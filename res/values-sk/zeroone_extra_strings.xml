@@ -153,4 +153,6 @@
     <string name="zeroone_charge_bypass_text">Batéria zostáva na svojej úrovni a telefón beží z nabíjačky. Vhodné na hranie.</string>
     <string name="zeroone_charge_limit">Nabíjať do</string>
     <string name="zeroone_charge_failed">Režim nabíjania sa nepodarilo zmeniť</string>
+    <string name="zeroone_app_rules_title">Pravidlá aplikácie</string>
+    <string name="zeroone_app_rules_summary">Sieť, senzory, automatické spúšťanie, obnovovacia frekvencia</string>
 </resources>

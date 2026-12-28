@@ -66,4 +66,6 @@
     <string name="zeroone_charge_bypass_text">Batarî di asta xwe de dimîne û telefon ji şarjkerê dixebite. Ji bo lîstikan baş e.</string>
     <string name="zeroone_charge_limit">Şarj bike heta</string>
     <string name="zeroone_charge_failed">Moda şarjê nehat guhertin</string>
+    <string name="zeroone_app_rules_title">Rêzikên sepanê</string>
+    <string name="zeroone_app_rules_summary">Tor, sensor, destpêkirina xweber, rêjeya nûkirinê</string>
 </resources>

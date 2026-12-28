@@ -167,4 +167,6 @@
     <string name="zeroone_charge_bypass_text">باتری در سطح خود می‌ماند و تلفن با شارژر کار می‌کند. مناسب بازی.</string>
     <string name="zeroone_charge_limit">شارژ تا</string>
     <string name="zeroone_charge_failed">حالت شارژ تغییر نکرد</string>
+    <string name="zeroone_app_rules_title">قوانین برنامه</string>
+    <string name="zeroone_app_rules_summary">شبکه، حسگرها، شروع خودکار، نرخ نوسازی</string>
 </resources>

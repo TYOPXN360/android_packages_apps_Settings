@@ -111,4 +111,6 @@
     <string name="zeroone_charge_bypass_text">ব্যাটারি নিজের স্তরে থাকে, ফোন চার্জার থেকে চলে। গেমিংয়ের জন্য ভালো।</string>
     <string name="zeroone_charge_limit">চার্জের সীমা</string>
     <string name="zeroone_charge_failed">চার্জিং মোড বদলানো যায়নি</string>
+    <string name="zeroone_app_rules_title">অ্যাপের নিয়ম</string>
+    <string name="zeroone_app_rules_summary">নেটওয়ার্ক, সেন্সর, স্বয়ংক্রিয় চালু, রিফ্রেশ রেট</string>
 </resources>

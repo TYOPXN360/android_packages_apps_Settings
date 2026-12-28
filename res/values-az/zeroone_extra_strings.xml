@@ -134,4 +134,6 @@
     <string name="zeroone_charge_bypass_text">Batareya öz səviyyəsində qalır, telefon adapterdən işləyir. Oyun üçün yaxşıdır.</string>
     <string name="zeroone_charge_limit">Şarj həddi</string>
     <string name="zeroone_charge_failed">Şarj rejimi dəyişdirilmədi</string>
+    <string name="zeroone_app_rules_title">Tətbiq qaydaları</string>
+    <string name="zeroone_app_rules_summary">Şəbəkə, sensorlar, avtomatik işəsalma, yenilənmə tezliyi</string>
 </resources>

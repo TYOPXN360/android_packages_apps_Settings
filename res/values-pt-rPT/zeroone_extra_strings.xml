@@ -172,4 +172,6 @@
     <string name="zeroone_charge_bypass_text">A bateria fica no nível atual e o telemóvel funciona a partir do carregador. Bom para jogos.</string>
     <string name="zeroone_charge_limit">Carregar até</string>
     <string name="zeroone_charge_failed">Não foi possível alterar o modo de carregamento</string>
+    <string name="zeroone_app_rules_title">Regras da app</string>
+    <string name="zeroone_app_rules_summary">Rede, sensores, início automático, taxa de atualização</string>
 </resources>

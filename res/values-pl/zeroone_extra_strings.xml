@@ -175,4 +175,6 @@
     <string name="zeroone_charge_bypass_text">Bateria zostaje na swoim poziomie, a telefon działa z ładowarki. Dobre do gier.</string>
     <string name="zeroone_charge_limit">Ładuj do</string>
     <string name="zeroone_charge_failed">Nie udało się zmienić trybu ładowania</string>
+    <string name="zeroone_app_rules_title">Reguły aplikacji</string>
+    <string name="zeroone_app_rules_summary">Sieć, czujniki, autostart, częstotliwość odświeżania</string>
 </resources>

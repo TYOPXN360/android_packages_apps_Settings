@@ -174,4 +174,6 @@
     <string name="zeroone_charge_bypass_text">Bateria rămâne la nivelul ei, iar telefonul merge de la încărcător. Bun pentru jocuri.</string>
     <string name="zeroone_charge_limit">Încarcă până la</string>
     <string name="zeroone_charge_failed">Modul de încărcare nu a putut fi schimbat</string>
+    <string name="zeroone_app_rules_title">Regulile aplicației</string>
+    <string name="zeroone_app_rules_summary">Rețea, senzori, pornire automată, rată de actualizare</string>
 </resources>

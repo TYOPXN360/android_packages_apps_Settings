@@ -390,4 +390,6 @@
     <string name="zeroone_charge_bypass_text">La batteria resta al suo livello e il telefono funziona dal caricatore. Ideale per giocare.</string>
     <string name="zeroone_charge_limit">Ricarica fino a</string>
     <string name="zeroone_charge_failed">Impossibile cambiare la modalità di ricarica</string>
+    <string name="zeroone_app_rules_title">Regole dell\'app</string>
+    <string name="zeroone_app_rules_summary">Rete, sensori, avvio automatico, frequenza di aggiornamento</string>
 </resources>

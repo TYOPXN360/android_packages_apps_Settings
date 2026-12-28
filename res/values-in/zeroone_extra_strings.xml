@@ -170,4 +170,6 @@
     <string name="zeroone_charge_bypass_text">Baterai diam di levelnya dan HP berjalan dari charger. Cocok untuk main game.</string>
     <string name="zeroone_charge_limit">Isi sampai</string>
     <string name="zeroone_charge_failed">Gagal mengubah mode pengisian daya</string>
+    <string name="zeroone_app_rules_title">Aturan aplikasi</string>
+    <string name="zeroone_app_rules_summary">Jaringan, sensor, mulai otomatis, refresh rate</string>
 </resources>

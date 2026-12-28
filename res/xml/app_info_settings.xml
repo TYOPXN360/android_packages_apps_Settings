@@ -102,6 +102,13 @@
         settings:controller="com.android.settings.applications.appinfo.AppOpenByDefaultPreferenceController" />
 
     <Preference
+        android:key="zeroone_app_rules"
+        android:title="@string/zeroone_app_rules_title"
+        android:summary="@string/zeroone_app_rules_summary"
+        settings:searchable="false"
+        settings:controller="com.android.settings.applications.appinfo.ZeroOneAppRulesPreferenceController" />
+
+    <Preference
         android:key="memory"
         android:title="@string/memory_settings_title"
         android:summary="@string/summary_placeholder"

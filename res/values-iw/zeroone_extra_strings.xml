@@ -140,4 +140,6 @@
     <string name="zeroone_charge_bypass_text">הסוללה נשארת ברמה שלה והטלפון פועל מהמטען. מתאים למשחקים.</string>
     <string name="zeroone_charge_limit">טעינה עד</string>
     <string name="zeroone_charge_failed">לא ניתן היה לשנות את מצב הטעינה</string>
+    <string name="zeroone_app_rules_title">כללים לאפליקציה</string>
+    <string name="zeroone_app_rules_summary">רשת, חיישנים, הפעלה אוטומטית, קצב רענון</string>
 </resources>

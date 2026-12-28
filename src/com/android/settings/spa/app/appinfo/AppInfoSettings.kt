@@ -176,6 +176,7 @@ private fun AppInfoSettings(packageInfoPresenter: PackageInfoPresenter) {
             AppBatteryPreference(app)
             AppLocalePreference(app)
             AppOpenByDefaultPreference(app)
+            ZeroOneAppRulesPreference(app)
             DefaultAppShortcuts(app)
         }
 

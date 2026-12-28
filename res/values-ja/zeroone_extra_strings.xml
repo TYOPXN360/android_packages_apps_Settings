@@ -169,4 +169,6 @@
     <string name="zeroone_charge_bypass_text">電池残量を保ったまま、充電器の電力で動作します。ゲームに最適です。</string>
     <string name="zeroone_charge_limit">充電の上限</string>
     <string name="zeroone_charge_failed">充電モードを変更できませんでした</string>
+    <string name="zeroone_app_rules_title">アプリのルール</string>
+    <string name="zeroone_app_rules_summary">ネットワーク、センサー、自動起動、リフレッシュ レート</string>
 </resources>

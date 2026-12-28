@@ -112,4 +112,6 @@
     <string name="zeroone_charge_bypass_text">بیٹری اپنی سطح پر رہتی ہے اور فون چارجر سے چلتا ہے۔ گیمنگ کے لیے اچھا۔</string>
     <string name="zeroone_charge_limit">چارج کی حد</string>
     <string name="zeroone_charge_failed">چارجنگ موڈ تبدیل نہیں ہو سکا</string>
+    <string name="zeroone_app_rules_title">ایپ کے اصول</string>
+    <string name="zeroone_app_rules_summary">نیٹ ورک، سینسرز، خودکار آغاز، ریفریش ریٹ</string>
 </resources>

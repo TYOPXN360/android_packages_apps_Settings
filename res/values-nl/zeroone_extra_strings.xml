@@ -171,4 +171,6 @@
     <string name="zeroone_charge_bypass_text">De batterij blijft op zijn niveau en de telefoon werkt op de oplader. Goed voor gamen.</string>
     <string name="zeroone_charge_limit">Opladen tot</string>
     <string name="zeroone_charge_failed">Kan de oplaadmodus niet wijzigen</string>
+    <string name="zeroone_app_rules_title">App-regels</string>
+    <string name="zeroone_app_rules_summary">Netwerk, sensoren, automatisch starten, verversingssnelheid</string>
 </resources>

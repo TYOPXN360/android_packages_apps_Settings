@@ -187,6 +187,7 @@ public class AppInfoDashboardFragment extends DashboardFragment
                 .setPackageName(packageName)
                 .setParentFragment(this);
 
+        use(ZeroOneAppRulesPreferenceController.class).setPackageName(packageName);
         use(AppPermissionPreferenceController.class).setParentFragment(this);
         use(AppPermissionPreferenceController.class).setPackageName(packageName);
         use(ManageAgentAppInteractionAccessPreferenceController.class).setParentFragment(this);

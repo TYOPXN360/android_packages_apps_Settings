@@ -189,4 +189,6 @@
     <string name="zeroone_charge_bypass_text">Pin giữ nguyên mức và điện thoại chạy bằng bộ sạc. Phù hợp khi chơi game.</string>
     <string name="zeroone_charge_limit">Sạc đến</string>
     <string name="zeroone_charge_failed">Không đổi được chế độ sạc</string>
+    <string name="zeroone_app_rules_title">Quy tắc ứng dụng</string>
+    <string name="zeroone_app_rules_summary">Mạng, cảm biến, tự khởi động, tốc độ làm mới</string>
 </resources>

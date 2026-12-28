@@ -165,4 +165,6 @@
     <string name="zeroone_charge_bypass_text">Aku püsib oma tasemel ja telefon töötab laadijalt. Sobib mängimiseks.</string>
     <string name="zeroone_charge_limit">Lae kuni</string>
     <string name="zeroone_charge_failed">Laadimisrežiimi ei saanud muuta</string>
+    <string name="zeroone_app_rules_title">Rakenduse reeglid</string>
+    <string name="zeroone_app_rules_summary">Võrk, andurid, automaatkäivitus, värskendussagedus</string>
 </resources>

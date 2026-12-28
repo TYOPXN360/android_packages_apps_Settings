@@ -122,4 +122,6 @@
     <string name="zeroone_charge_bypass_text">La bateria es manté al seu nivell i el telèfon funciona amb el carregador. Ideal per jugar.</string>
     <string name="zeroone_charge_limit">Carrega fins al</string>
     <string name="zeroone_charge_failed">No s\'ha pogut canviar el mode de càrrega</string>
+    <string name="zeroone_app_rules_title">Regles de l\'aplicació</string>
+    <string name="zeroone_app_rules_summary">Xarxa, sensors, inici automàtic, freqüència d\'actualització</string>
 </resources>

@@ -311,4 +311,6 @@
     <string name="zeroone_charge_bypass_text">Батарея лишається на своєму рівні, телефон працює від зарядного пристрою. Добре для ігор.</string>
     <string name="zeroone_charge_limit">Заряджати до</string>
     <string name="zeroone_charge_failed">Не вдалося змінити режим заряджання</string>
+    <string name="zeroone_app_rules_title">Правила додатка</string>
+    <string name="zeroone_app_rules_summary">Мережа, датчики, автозапуск, частота оновлення</string>
 </resources>

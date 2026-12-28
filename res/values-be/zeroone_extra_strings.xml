@@ -165,4 +165,6 @@
     <string name="zeroone_charge_bypass_text">Акумулятар застаецца на сваім узроўні, тэлефон працуе ад зараднай прылады. Добра для гульняў.</string>
     <string name="zeroone_charge_limit">Зараджаць да</string>
     <string name="zeroone_charge_failed">Не ўдалося змяніць рэжым зарадкі</string>
+    <string name="zeroone_app_rules_title">Правілы праграмы</string>
+    <string name="zeroone_app_rules_summary">Сетка, датчыкі, аўтазапуск, частата абнаўлення</string>
 </resources>

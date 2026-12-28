@@ -576,4 +576,6 @@
     <string name="zeroone_charge_bypass_text">The battery rests at its level and the phone runs from the charger. Good for gaming.</string>
     <string name="zeroone_charge_limit">Charge up to</string>
     <string name="zeroone_charge_failed">Could not change the charging mode</string>
+    <string name="zeroone_app_rules_title">App rules</string>
+    <string name="zeroone_app_rules_summary">Network, sensors, autostart, refresh rate</string>
 </resources>

@@ -483,4 +483,6 @@ Die Funktion „Glasklare Anrufe“ ist bei der WLAN-Telefonie und in den meiste
     <string name="zeroone_charge_bypass_text">Der Akku bleibt auf seinem Stand und das Telefon läuft über das Ladegerät. Gut zum Spielen.</string>
     <string name="zeroone_charge_limit">Laden bis</string>
     <string name="zeroone_charge_failed">Lademodus konnte nicht geändert werden</string>
+    <string name="zeroone_app_rules_title">App-Regeln</string>
+    <string name="zeroone_app_rules_summary">Netzwerk, Sensoren, Autostart, Bildwiederholrate</string>
 </resources>
