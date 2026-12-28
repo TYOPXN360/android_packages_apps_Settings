@@ -37,6 +37,7 @@ import android.view.Gravity;
 import android.view.Surface;
 import android.view.View;
 import android.view.ViewGroup;
+import android.view.ViewParent;
 import android.view.WindowInsets;
 import android.view.WindowManager;
 import android.view.accessibility.AccessibilityManager;
@@ -268,6 +269,7 @@ public class UdfpsEnrollEnrollingView extends GlifLayout {
         initUdfpsEnrollView(udfpsProps, udfpsEnrollHelper);
 
         if (!mIsLandscape) {
+            showEnrollViewOutsideItsContainer();
             adjustPortraitPaddings();
         } else if (mShouldUseReverseLandscape) {
             swapHeaderAndContent();
@@ -335,6 +337,22 @@ public class UdfpsEnrollEnrollingView extends GlifLayout {
 
         mUdfpsEnrollView.setOverlayParams(params);
         mUdfpsEnrollView.setEnrollHelper(udfpsEnrollHelper);
+    }
+
+    /**
+     * In portrait the container of the enroll view is 0 high, and the view is placed over the
+     * sensor by its margins: outside the container and, with a sensor low on the screen, also
+     * outside the scrolling content. One parent that clips is enough to hide all of it.
+     */
+    private void showEnrollViewOutsideItsContainer() {
+        for (ViewParent parent = mUdfpsEnrollView.getParent();
+                parent instanceof ViewGroup group; parent = parent.getParent()) {
+            group.setClipChildren(false);
+            group.setClipToPadding(false);
+            if (group == this) {
+                break;
+            }
+        }
     }
 
     private void adjustPortraitPaddings() {
