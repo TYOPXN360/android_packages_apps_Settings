@@ -119,4 +119,8 @@
     <string name="zeroone_charge_failed">Lataustilaa ei voitu muuttaa</string>
     <string name="zeroone_app_rules_title">Sovelluksen säännöt</string>
     <string name="zeroone_app_rules_summary">Verkko, anturit, automaattinen käynnistys, virkistystaajuus</string>
+    <string name="zeroone_nr_sa_title">Itsenäinen 5G (SA)</string>
+    <string name="zeroone_nr_sa_summary">Käytä SA-verkkoja, kun niitä on saatavilla</string>
+    <string name="zeroone_nr_sa_summary_no_5g">Valitse ensin verkkotyyppi, jossa on 5G</string>
+    <string name="zeroone_nr_sa_failed">5G SA:n muuttaminen epäonnistui</string>
 </resources>

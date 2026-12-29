@@ -176,4 +176,8 @@
     <string name="zeroone_charge_failed">Modul de încărcare nu a putut fi schimbat</string>
     <string name="zeroone_app_rules_title">Regulile aplicației</string>
     <string name="zeroone_app_rules_summary">Rețea, senzori, pornire automată, rată de actualizare</string>
+    <string name="zeroone_nr_sa_title">5G independent (SA)</string>
+    <string name="zeroone_nr_sa_summary">Folosește rețele SA când sunt disponibile</string>
+    <string name="zeroone_nr_sa_summary_no_5g">Alege mai întâi un tip de rețea cu 5G</string>
+    <string name="zeroone_nr_sa_failed">Nu s-a putut modifica 5G SA</string>
 </resources>

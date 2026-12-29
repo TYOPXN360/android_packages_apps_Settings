@@ -578,4 +578,8 @@
     <string name="zeroone_charge_failed">Could not change the charging mode</string>
     <string name="zeroone_app_rules_title">App rules</string>
     <string name="zeroone_app_rules_summary">Network, sensors, autostart, refresh rate</string>
+    <string name="zeroone_nr_sa_title">5G standalone (SA)</string>
+    <string name="zeroone_nr_sa_summary">Use SA networks when available</string>
+    <string name="zeroone_nr_sa_summary_no_5g">Choose a network type with 5G first</string>
+    <string name="zeroone_nr_sa_failed">Couldn\'t change 5G SA</string>
 </resources>

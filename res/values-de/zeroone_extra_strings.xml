@@ -485,4 +485,8 @@ Die Funktion „Glasklare Anrufe“ ist bei der WLAN-Telefonie und in den meiste
     <string name="zeroone_charge_failed">Lademodus konnte nicht geändert werden</string>
     <string name="zeroone_app_rules_title">App-Regeln</string>
     <string name="zeroone_app_rules_summary">Netzwerk, Sensoren, Autostart, Bildwiederholrate</string>
+    <string name="zeroone_nr_sa_title">5G Standalone (SA)</string>
+    <string name="zeroone_nr_sa_summary">SA-Netze verwenden, wenn verfügbar</string>
+    <string name="zeroone_nr_sa_summary_no_5g">Zuerst einen Netzwerktyp mit 5G auswählen</string>
+    <string name="zeroone_nr_sa_failed">5G SA konnte nicht geändert werden</string>
 </resources>

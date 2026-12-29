@@ -87,4 +87,8 @@
     <string name="zeroone_charge_failed">Opladningstilstanden kunne ikke ændres</string>
     <string name="zeroone_app_rules_title">Appregler</string>
     <string name="zeroone_app_rules_summary">Netværk, sensorer, automatisk start, opdateringshastighed</string>
+    <string name="zeroone_nr_sa_title">Selvstændigt 5G (SA)</string>
+    <string name="zeroone_nr_sa_summary">Brug SA-netværk, når de er tilgængelige</string>
+    <string name="zeroone_nr_sa_summary_no_5g">Vælg først en netværkstype med 5G</string>
+    <string name="zeroone_nr_sa_failed">5G SA kunne ikke ændres</string>
 </resources>

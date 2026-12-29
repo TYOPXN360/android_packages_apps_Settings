@@ -122,4 +122,8 @@
     <string name="zeroone_charge_failed">Režim punjenja nije promenjen</string>
     <string name="zeroone_app_rules_title">Pravila za aplikaciju</string>
     <string name="zeroone_app_rules_summary">Mreža, senzori, automatsko pokretanje, učestalost osvežavanja</string>
+    <string name="zeroone_nr_sa_title">Samostalna 5G mreža (SA)</string>
+    <string name="zeroone_nr_sa_summary">Koristi SA mreže kada su dostupne</string>
+    <string name="zeroone_nr_sa_summary_no_5g">Prvo izaberite tip mreže sa 5G</string>
+    <string name="zeroone_nr_sa_failed">Promena 5G SA nije uspela</string>
 </resources>

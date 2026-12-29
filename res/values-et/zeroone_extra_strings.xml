@@ -167,4 +167,8 @@
     <string name="zeroone_charge_failed">Laadimisrežiimi ei saanud muuta</string>
     <string name="zeroone_app_rules_title">Rakenduse reeglid</string>
     <string name="zeroone_app_rules_summary">Võrk, andurid, automaatkäivitus, värskendussagedus</string>
+    <string name="zeroone_nr_sa_title">Iseseisev 5G (SA)</string>
+    <string name="zeroone_nr_sa_summary">Kasuta SA-võrke, kui need on saadaval</string>
+    <string name="zeroone_nr_sa_summary_no_5g">Vali esmalt 5G-ga võrgutüüp</string>
+    <string name="zeroone_nr_sa_failed">5G SA-d ei saanud muuta</string>
 </resources>

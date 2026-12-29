@@ -175,4 +175,8 @@
     <string name="zeroone_charge_failed">Şarj modu değiştirilemedi</string>
     <string name="zeroone_app_rules_title">Uygulama kuralları</string>
     <string name="zeroone_app_rules_summary">Ağ, sensörler, otomatik başlatma, yenileme hızı</string>
+    <string name="zeroone_nr_sa_title">Bağımsız 5G (SA)</string>
+    <string name="zeroone_nr_sa_summary">Kullanılabilir olduğunda SA ağlarını kullan</string>
+    <string name="zeroone_nr_sa_summary_no_5g">Önce 5G içeren bir ağ türü seçin</string>
+    <string name="zeroone_nr_sa_failed">5G SA değiştirilemedi</string>
 </resources>

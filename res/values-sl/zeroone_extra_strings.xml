@@ -141,4 +141,8 @@
     <string name="zeroone_charge_failed">Načina polnjenja ni bilo mogoče spremeniti</string>
     <string name="zeroone_app_rules_title">Pravila aplikacije</string>
     <string name="zeroone_app_rules_summary">Omrežje, tipala, samodejni zagon, hitrost osveževanja</string>
+    <string name="zeroone_nr_sa_title">Samostojno omrežje 5G (SA)</string>
+    <string name="zeroone_nr_sa_summary">Uporabi omrežja SA, ko so na voljo</string>
+    <string name="zeroone_nr_sa_summary_no_5g">Najprej izberite vrsto omrežja s 5G</string>
+    <string name="zeroone_nr_sa_failed">5G SA ni bilo mogoče spremeniti</string>
 </resources>

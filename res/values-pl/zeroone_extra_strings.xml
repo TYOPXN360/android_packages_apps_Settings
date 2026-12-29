@@ -177,4 +177,8 @@
     <string name="zeroone_charge_failed">Nie udało się zmienić trybu ładowania</string>
     <string name="zeroone_app_rules_title">Reguły aplikacji</string>
     <string name="zeroone_app_rules_summary">Sieć, czujniki, autostart, częstotliwość odświeżania</string>
+    <string name="zeroone_nr_sa_title">Samodzielna sieć 5G (SA)</string>
+    <string name="zeroone_nr_sa_summary">Używaj sieci SA, gdy są dostępne</string>
+    <string name="zeroone_nr_sa_summary_no_5g">Najpierw wybierz typ sieci z 5G</string>
+    <string name="zeroone_nr_sa_failed">Nie udało się zmienić 5G SA</string>
 </resources>

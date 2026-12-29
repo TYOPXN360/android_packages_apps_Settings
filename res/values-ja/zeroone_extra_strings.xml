@@ -171,4 +171,8 @@
     <string name="zeroone_charge_failed">充電モードを変更できませんでした</string>
     <string name="zeroone_app_rules_title">アプリのルール</string>
     <string name="zeroone_app_rules_summary">ネットワーク、センサー、自動起動、リフレッシュ レート</string>
+    <string name="zeroone_nr_sa_title">5G スタンドアローン（SA）</string>
+    <string name="zeroone_nr_sa_summary">利用可能な場合に SA ネットワークを使用します</string>
+    <string name="zeroone_nr_sa_summary_no_5g">先に 5G を含むネットワークの種類を選択してください</string>
+    <string name="zeroone_nr_sa_failed">5G SA を変更できませんでした</string>
 </resources>

@@ -168,4 +168,8 @@
     <string name="zeroone_charge_failed">تعذّر تغيير وضع الشحن</string>
     <string name="zeroone_app_rules_title">قواعد التطبيق</string>
     <string name="zeroone_app_rules_summary">الشبكة والمستشعرات والتشغيل التلقائي ومعدل التحديث</string>
+    <string name="zeroone_nr_sa_title">شبكة 5G المستقلة (SA)</string>
+    <string name="zeroone_nr_sa_summary">استخدام شبكات SA عند توفّرها</string>
+    <string name="zeroone_nr_sa_summary_no_5g">اختَر أولاً نوع شبكة يتضمّن 5G</string>
+    <string name="zeroone_nr_sa_failed">تعذّر تغيير 5G SA</string>
 </resources>

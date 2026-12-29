@@ -175,4 +175,8 @@
     <string name="zeroone_charge_failed">A töltési mód nem változott meg</string>
     <string name="zeroone_app_rules_title">Alkalmazásszabályok</string>
     <string name="zeroone_app_rules_summary">Hálózat, érzékelők, automatikus indítás, képfrissítési gyakoriság</string>
+    <string name="zeroone_nr_sa_title">Önálló 5G (SA)</string>
+    <string name="zeroone_nr_sa_summary">SA-hálózatok használata, ha elérhetők</string>
+    <string name="zeroone_nr_sa_summary_no_5g">Előbb válasszon 5G-t tartalmazó hálózattípust</string>
+    <string name="zeroone_nr_sa_failed">Az 5G SA módosítása nem sikerült</string>
 </resources>

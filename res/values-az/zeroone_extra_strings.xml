@@ -136,4 +136,8 @@
     <string name="zeroone_charge_failed">Şarj rejimi dəyişdirilmədi</string>
     <string name="zeroone_app_rules_title">Tətbiq qaydaları</string>
     <string name="zeroone_app_rules_summary">Şəbəkə, sensorlar, avtomatik işəsalma, yenilənmə tezliyi</string>
+    <string name="zeroone_nr_sa_title">Müstəqil 5G (SA)</string>
+    <string name="zeroone_nr_sa_summary">Mövcud olduqda SA şəbəkələrindən istifadə et</string>
+    <string name="zeroone_nr_sa_summary_no_5g">Əvvəlcə 5G olan şəbəkə növünü seçin</string>
+    <string name="zeroone_nr_sa_failed">5G SA dəyişdirilmədi</string>
 </resources>

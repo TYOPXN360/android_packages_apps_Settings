@@ -141,4 +141,8 @@
     <string name="zeroone_charge_failed">Laddningsläget kunde inte ändras</string>
     <string name="zeroone_app_rules_title">Appregler</string>
     <string name="zeroone_app_rules_summary">Nätverk, sensorer, autostart, uppdateringsfrekvens</string>
+    <string name="zeroone_nr_sa_title">Fristående 5G (SA)</string>
+    <string name="zeroone_nr_sa_summary">Använd SA-nätverk när de är tillgängliga</string>
+    <string name="zeroone_nr_sa_summary_no_5g">Välj först en nätverkstyp med 5G</string>
+    <string name="zeroone_nr_sa_failed">Det gick inte att ändra 5G SA</string>
 </resources>

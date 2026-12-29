@@ -76,4 +76,8 @@
     <string name="zeroone_charge_failed">சார்ஜிங் பயன்முறையை மாற்ற முடியவில்லை</string>
     <string name="zeroone_app_rules_title">ஆப்ஸ் விதிகள்</string>
     <string name="zeroone_app_rules_summary">நெட்வொர்க், சென்சார்கள், தானியங்கு தொடக்கம், புதுப்பிப்பு வீதம்</string>
+    <string name="zeroone_nr_sa_title">தனித்த 5G (SA)</string>
+    <string name="zeroone_nr_sa_summary">கிடைக்கும்போது SA நெட்வொர்க்குகளைப் பயன்படுத்தும்</string>
+    <string name="zeroone_nr_sa_summary_no_5g">முதலில் 5G உள்ள நெட்வொர்க் வகையைத் தேர்ந்தெடுக்கவும்</string>
+    <string name="zeroone_nr_sa_failed">5G SAவை மாற்ற முடியவில்லை</string>
 </resources>

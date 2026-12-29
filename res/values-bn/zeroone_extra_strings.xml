@@ -113,4 +113,8 @@
     <string name="zeroone_charge_failed">চার্জিং মোড বদলানো যায়নি</string>
     <string name="zeroone_app_rules_title">অ্যাপের নিয়ম</string>
     <string name="zeroone_app_rules_summary">নেটওয়ার্ক, সেন্সর, স্বয়ংক্রিয় চালু, রিফ্রেশ রেট</string>
+    <string name="zeroone_nr_sa_title">5G স্ট্যান্ডঅ্যালোন (SA)</string>
+    <string name="zeroone_nr_sa_summary">উপলভ্য হলে SA নেটওয়ার্ক ব্যবহার করুন</string>
+    <string name="zeroone_nr_sa_summary_no_5g">প্রথমে 5G সহ নেটওয়ার্কের ধরন বেছে নিন</string>
+    <string name="zeroone_nr_sa_failed">5G SA পরিবর্তন করা যায়নি</string>
 </resources>

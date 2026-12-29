@@ -167,4 +167,8 @@
     <string name="zeroone_charge_failed">Не ўдалося змяніць рэжым зарадкі</string>
     <string name="zeroone_app_rules_title">Правілы праграмы</string>
     <string name="zeroone_app_rules_summary">Сетка, датчыкі, аўтазапуск, частата абнаўлення</string>
+    <string name="zeroone_nr_sa_title">Аўтаномная сетка 5G (SA)</string>
+    <string name="zeroone_nr_sa_summary">Выкарыстоўваць сеткі SA, калі яны даступныя</string>
+    <string name="zeroone_nr_sa_summary_no_5g">Спачатку выберыце тып сеткі з 5G</string>
+    <string name="zeroone_nr_sa_failed">Не ўдалося змяніць 5G SA</string>
 </resources>

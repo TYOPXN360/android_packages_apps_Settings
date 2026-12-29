@@ -189,4 +189,8 @@
     <string name="zeroone_charge_failed">Режимът на зареждане не бе променен</string>
     <string name="zeroone_app_rules_title">Правила за приложението</string>
     <string name="zeroone_app_rules_summary">Мрежа, сензори, автоматично стартиране, честота на опресняване</string>
+    <string name="zeroone_nr_sa_title">Самостоятелна 5G мрежа (SA)</string>
+    <string name="zeroone_nr_sa_summary">Използване на SA мрежи, когато са налични</string>
+    <string name="zeroone_nr_sa_summary_no_5g">Първо изберете тип мрежа с 5G</string>
+    <string name="zeroone_nr_sa_failed">5G SA не можа да се промени</string>
 </resources>

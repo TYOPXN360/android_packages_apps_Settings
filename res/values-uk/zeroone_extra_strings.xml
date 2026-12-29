@@ -313,4 +313,8 @@
     <string name="zeroone_charge_failed">Не вдалося змінити режим заряджання</string>
     <string name="zeroone_app_rules_title">Правила додатка</string>
     <string name="zeroone_app_rules_summary">Мережа, датчики, автозапуск, частота оновлення</string>
+    <string name="zeroone_nr_sa_title">Автономна мережа 5G (SA)</string>
+    <string name="zeroone_nr_sa_summary">Використовувати мережі SA, коли вони доступні</string>
+    <string name="zeroone_nr_sa_summary_no_5g">Спочатку виберіть тип мережі з 5G</string>
+    <string name="zeroone_nr_sa_failed">Не вдалося змінити 5G SA</string>
 </resources>

@@ -170,4 +170,8 @@
     <string name="zeroone_charge_failed">충전 모드를 변경할 수 없습니다</string>
     <string name="zeroone_app_rules_title">앱 규칙</string>
     <string name="zeroone_app_rules_summary">네트워크, 센서, 자동 시작, 화면 재생 빈도</string>
+    <string name="zeroone_nr_sa_title">5G 단독 모드(SA)</string>
+    <string name="zeroone_nr_sa_summary">사용 가능한 경우 SA 네트워크 사용</string>
+    <string name="zeroone_nr_sa_summary_no_5g">먼저 5G가 포함된 네트워크 유형을 선택하세요</string>
+    <string name="zeroone_nr_sa_failed">5G SA를 변경할 수 없습니다</string>
 </resources>

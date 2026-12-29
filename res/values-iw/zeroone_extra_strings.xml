@@ -142,4 +142,8 @@
     <string name="zeroone_charge_failed">לא ניתן היה לשנות את מצב הטעינה</string>
     <string name="zeroone_app_rules_title">כללים לאפליקציה</string>
     <string name="zeroone_app_rules_summary">רשת, חיישנים, הפעלה אוטומטית, קצב רענון</string>
+    <string name="zeroone_nr_sa_title">רשת 5G עצמאית (SA)</string>
+    <string name="zeroone_nr_sa_summary">שימוש ברשתות SA כשהן זמינות</string>
+    <string name="zeroone_nr_sa_summary_no_5g">יש לבחור קודם סוג רשת עם 5G</string>
+    <string name="zeroone_nr_sa_failed">לא ניתן היה לשנות את 5G SA</string>
 </resources>

@@ -172,4 +172,8 @@
     <string name="zeroone_charge_failed">Gagal mengubah mode pengisian daya</string>
     <string name="zeroone_app_rules_title">Aturan aplikasi</string>
     <string name="zeroone_app_rules_summary">Jaringan, sensor, mulai otomatis, refresh rate</string>
+    <string name="zeroone_nr_sa_title">5G mandiri (SA)</string>
+    <string name="zeroone_nr_sa_summary">Gunakan jaringan SA jika tersedia</string>
+    <string name="zeroone_nr_sa_summary_no_5g">Pilih jenis jaringan dengan 5G terlebih dahulu</string>
+    <string name="zeroone_nr_sa_failed">5G SA tidak dapat diubah</string>
 </resources>

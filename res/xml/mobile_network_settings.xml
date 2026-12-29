@@ -196,6 +196,13 @@
             settings:searchable="false"
             settings:controller="com.android.settings.network.telephony.EnabledNetworkModePreferenceController"/>
 
+        <!-- Settings search is handled by NrSaSearchItem. -->
+        <com.android.settings.spa.preference.ComposePreference
+            android:key="zeroone_nr_sa"
+            android:order="205"
+            settings:searchable="false"
+            settings:controller="com.android.settings.network.telephony.NrSaPreferenceController"/>
+
         <!-- Settings search is handled by CarrierSettingsVersionSearchItem. -->
         <Preference
             android:key="carrier_settings_version_key"

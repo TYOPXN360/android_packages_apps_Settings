@@ -114,4 +114,8 @@
     <string name="zeroone_charge_failed">چارجنگ موڈ تبدیل نہیں ہو سکا</string>
     <string name="zeroone_app_rules_title">ایپ کے اصول</string>
     <string name="zeroone_app_rules_summary">نیٹ ورک، سینسرز، خودکار آغاز، ریفریش ریٹ</string>
+    <string name="zeroone_nr_sa_title">خودمختار 5G (SA)</string>
+    <string name="zeroone_nr_sa_summary">دستیاب ہونے پر SA نیٹ ورکس استعمال کریں</string>
+    <string name="zeroone_nr_sa_summary_no_5g">پہلے 5G والی نیٹ ورک کی قسم منتخب کریں</string>
+    <string name="zeroone_nr_sa_failed">5G SA کو تبدیل نہیں کیا جا سکا</string>
 </resources>

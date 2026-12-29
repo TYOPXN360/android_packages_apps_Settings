@@ -146,6 +146,7 @@ android_library {
         // ZeroOne dependencies
         "VendorSupport-preference",
         "ZeroOneExpressiveUI",
+        "ZeroOneNrSa",
         "androidx.palette_palette",
     ],
 

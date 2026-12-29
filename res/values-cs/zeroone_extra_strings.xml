@@ -162,4 +162,8 @@
     <string name="zeroone_charge_failed">Režim nabíjení se nepodařilo změnit</string>
     <string name="zeroone_app_rules_title">Pravidla aplikace</string>
     <string name="zeroone_app_rules_summary">Síť, senzory, automatické spouštění, obnovovací frekvence</string>
+    <string name="zeroone_nr_sa_title">Samostatná síť 5G (SA)</string>
+    <string name="zeroone_nr_sa_summary">Používat sítě SA, když jsou dostupné</string>
+    <string name="zeroone_nr_sa_summary_no_5g">Nejdřív vyberte typ sítě s 5G</string>
+    <string name="zeroone_nr_sa_failed">5G SA se nepodařilo změnit</string>
 </resources>

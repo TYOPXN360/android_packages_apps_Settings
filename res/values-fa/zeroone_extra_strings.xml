@@ -169,4 +169,8 @@
     <string name="zeroone_charge_failed">حالت شارژ تغییر نکرد</string>
     <string name="zeroone_app_rules_title">قوانین برنامه</string>
     <string name="zeroone_app_rules_summary">شبکه، حسگرها، شروع خودکار، نرخ نوسازی</string>
+    <string name="zeroone_nr_sa_title">شبکه 5G مستقل (SA)</string>
+    <string name="zeroone_nr_sa_summary">استفاده از شبکه‌های SA درصورت دردسترس بودن</string>
+    <string name="zeroone_nr_sa_summary_no_5g">ابتدا نوع شبکه‌ای با 5G انتخاب کنید</string>
+    <string name="zeroone_nr_sa_failed">تغییر 5G SA ممکن نشد</string>
 </resources>

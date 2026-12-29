@@ -191,4 +191,8 @@
     <string name="zeroone_charge_failed">Không đổi được chế độ sạc</string>
     <string name="zeroone_app_rules_title">Quy tắc ứng dụng</string>
     <string name="zeroone_app_rules_summary">Mạng, cảm biến, tự khởi động, tốc độ làm mới</string>
+    <string name="zeroone_nr_sa_title">5G độc lập (SA)</string>
+    <string name="zeroone_nr_sa_summary">Dùng mạng SA khi có</string>
+    <string name="zeroone_nr_sa_summary_no_5g">Trước tiên hãy chọn loại mạng có 5G</string>
+    <string name="zeroone_nr_sa_failed">Không thể thay đổi 5G SA</string>
 </resources>

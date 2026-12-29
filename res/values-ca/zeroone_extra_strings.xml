@@ -124,4 +124,8 @@
     <string name="zeroone_charge_failed">No s\'ha pogut canviar el mode de càrrega</string>
     <string name="zeroone_app_rules_title">Regles de l\'aplicació</string>
     <string name="zeroone_app_rules_summary">Xarxa, sensors, inici automàtic, freqüència d\'actualització</string>
+    <string name="zeroone_nr_sa_title">5G autònom (SA)</string>
+    <string name="zeroone_nr_sa_summary">Utilitza xarxes SA quan estiguin disponibles</string>
+    <string name="zeroone_nr_sa_summary_no_5g">Primer tria un tipus de xarxa amb 5G</string>
+    <string name="zeroone_nr_sa_failed">No s\'ha pogut canviar 5G SA</string>
 </resources>

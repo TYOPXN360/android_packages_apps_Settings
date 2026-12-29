@@ -174,4 +174,8 @@
     <string name="zeroone_charge_failed">Não foi possível alterar o modo de carregamento</string>
     <string name="zeroone_app_rules_title">Regras da app</string>
     <string name="zeroone_app_rules_summary">Rede, sensores, início automático, taxa de atualização</string>
+    <string name="zeroone_nr_sa_title">5G autónomo (SA)</string>
+    <string name="zeroone_nr_sa_summary">Usar redes SA quando disponíveis</string>
+    <string name="zeroone_nr_sa_summary_no_5g">Escolha primeiro um tipo de rede com 5G</string>
+    <string name="zeroone_nr_sa_failed">Não foi possível alterar o 5G SA</string>
 </resources>

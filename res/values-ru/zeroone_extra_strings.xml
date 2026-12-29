@@ -177,4 +177,8 @@
     <string name="zeroone_charge_failed">Не удалось изменить режим зарядки</string>
     <string name="zeroone_app_rules_title">Правила приложения</string>
     <string name="zeroone_app_rules_summary">Сеть, датчики, автозапуск, частота обновления</string>
+    <string name="zeroone_nr_sa_title">Автономная сеть 5G (SA)</string>
+    <string name="zeroone_nr_sa_summary">Использовать сети SA, когда они доступны</string>
+    <string name="zeroone_nr_sa_summary_no_5g">Сначала выберите тип сети с 5G</string>
+    <string name="zeroone_nr_sa_failed">Не удалось изменить 5G SA</string>
 </resources>

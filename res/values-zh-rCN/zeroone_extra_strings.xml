@@ -438,4 +438,8 @@
     <string name="zeroone_charge_failed">无法更改充电模式</string>
     <string name="zeroone_app_rules_title">应用规则</string>
     <string name="zeroone_app_rules_summary">网络、传感器、自启动、刷新率</string>
+    <string name="zeroone_nr_sa_title">5G 独立组网 (SA)</string>
+    <string name="zeroone_nr_sa_summary">在可用时使用 SA 网络</string>
+    <string name="zeroone_nr_sa_summary_no_5g">请先选择包含 5G 的网络类型</string>
+    <string name="zeroone_nr_sa_failed">无法更改 5G SA</string>
 </resources>

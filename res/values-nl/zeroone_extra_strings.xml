@@ -173,4 +173,8 @@
     <string name="zeroone_charge_failed">Kan de oplaadmodus niet wijzigen</string>
     <string name="zeroone_app_rules_title">App-regels</string>
     <string name="zeroone_app_rules_summary">Netwerk, sensoren, automatisch starten, verversingssnelheid</string>
+    <string name="zeroone_nr_sa_title">Zelfstandig 5G (SA)</string>
+    <string name="zeroone_nr_sa_summary">SA-netwerken gebruiken als ze beschikbaar zijn</string>
+    <string name="zeroone_nr_sa_summary_no_5g">Kies eerst een netwerktype met 5G</string>
+    <string name="zeroone_nr_sa_failed">5G SA kon niet worden gewijzigd</string>
 </resources>

@@ -68,4 +68,8 @@
     <string name="zeroone_charge_failed">Moda şarjê nehat guhertin</string>
     <string name="zeroone_app_rules_title">Rêzikên sepanê</string>
     <string name="zeroone_app_rules_summary">Tor, sensor, destpêkirina xweber, rêjeya nûkirinê</string>
+    <string name="zeroone_nr_sa_title">5G ya serbixwe (SA)</string>
+    <string name="zeroone_nr_sa_summary">Dema hebin, torên SA bi kar bîne</string>
+    <string name="zeroone_nr_sa_summary_no_5g">Pêşî cureyekî torê yê bi 5G hilbijêre</string>
+    <string name="zeroone_nr_sa_failed">5G SA nehat guhertin</string>
 </resources>

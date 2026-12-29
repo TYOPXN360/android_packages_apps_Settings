@@ -144,4 +144,8 @@
     <string name="zeroone_charge_failed">Δεν ήταν δυνατή η αλλαγή της φόρτισης</string>
     <string name="zeroone_app_rules_title">Κανόνες εφαρμογής</string>
     <string name="zeroone_app_rules_summary">Δίκτυο, αισθητήρες, αυτόματη εκκίνηση, ρυθμός ανανέωσης</string>
+    <string name="zeroone_nr_sa_title">Αυτόνομο 5G (SA)</string>
+    <string name="zeroone_nr_sa_summary">Χρήση δικτύων SA όταν είναι διαθέσιμα</string>
+    <string name="zeroone_nr_sa_summary_no_5g">Επιλέξτε πρώτα έναν τύπο δικτύου με 5G</string>
+    <string name="zeroone_nr_sa_failed">Δεν ήταν δυνατή η αλλαγή του 5G SA</string>
 </resources>
