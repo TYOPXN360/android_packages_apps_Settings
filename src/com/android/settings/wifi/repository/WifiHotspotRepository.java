@@ -94,6 +94,7 @@ public class WifiHotspotRepository {
     protected Boolean mIs6gBandSupported;
     protected SapBand mBand6g = new SapBand(WifiScanner.WIFI_BAND_6_GHZ);
     protected MutableLiveData<Boolean> m6gAvailable;
+    protected ActiveCountryCodeChangedCallback mActiveCountryCodeChangedCallback;
 
     @VisibleForTesting
     Boolean mIsConfigShowSpeed;
@@ -196,10 +197,24 @@ public class WifiHotspotRepository {
     }
 
     /**
+     * Set to auto refresh data.
+     *
+     * @param enabled whether the auto refresh should be enabled or not.
+     */
+    public void setAutoRefresh(boolean enabled) {
+        if (enabled) {
+            startAutoRefresh();
+        } else {
+            stopAutoRefresh();
+        }
+    }
+
+    /**
      * Gets SecurityType LiveData
      */
     public LiveData<Integer> getSecurityType() {
         if (mSecurityType == null) {
+            startAutoRefresh();
             mSecurityType = new MutableLiveData<>();
             updateSecurityType();
             log("getSecurityType():" + mSecurityType.getValue());
@@ -252,6 +267,7 @@ public class WifiHotspotRepository {
      */
     public LiveData<Integer> getSpeedType() {
         if (mSpeedType == null) {
+            startAutoRefresh();
             mSpeedType = new MutableLiveData<>();
             updateSpeedType();
             log("getSpeedType():" + mSpeedType.getValue());
@@ -427,7 +443,10 @@ public class WifiHotspotRepository {
      * @return {@code true} if Wi-Fi Hotspot 5 GHz Band is available
      */
     public boolean is5gAvailable() {
-        return is5GHzBandSupported();
+        if (!mBand5g.isChannelsReady && is5GHzBandSupported()) {
+            isChannelAvailable(mBand5g);
+        }
+        return mBand5g.isAvailable();
     }
 
     /**
@@ -466,7 +485,10 @@ public class WifiHotspotRepository {
      * @return {@code true} if Wi-Fi Hotspot 6 GHz Band is available
      */
     public boolean is6gAvailable() {
-        return is6GHzBandSupported();
+        if (!mBand6g.isChannelsReady && is6GHzBandSupported()) {
+            isChannelAvailable(mBand6g);
+        }
+        return mBand6g.isAvailable();
     }
 
     /**
@@ -568,6 +590,64 @@ public class WifiHotspotRepository {
         mIsSpeedFeatureAvailable = true;
         log("isSpeedFeatureAvailable():true");
         return true;
+    }
+
+    protected void purgeRefreshData() {
+        mBand5g.isChannelsReady = false;
+        mBand6g.isChannelsReady = false;
+    }
+
+    protected void startAutoRefresh() {
+        if (mActiveCountryCodeChangedCallback != null) {
+            return;
+        }
+        log("startMonitorSoftApConfiguration()");
+        mActiveCountryCodeChangedCallback = new ActiveCountryCodeChangedCallback();
+        mWifiManager.registerActiveCountryCodeChangedCallback(mAppContext.getMainExecutor(),
+                mActiveCountryCodeChangedCallback);
+    }
+
+    protected void stopAutoRefresh() {
+        if (mActiveCountryCodeChangedCallback == null) {
+            return;
+        }
+        log("stopMonitorSoftApConfiguration()");
+        mWifiManager.unregisterActiveCountryCodeChangedCallback(mActiveCountryCodeChangedCallback);
+        mActiveCountryCodeChangedCallback = null;
+    }
+
+    /**
+     * Moves a hotspot that is saved for 6 GHz only to 5 GHz where 6 GHz is not allowed, because it
+     * can't start there. Does nothing as long as 5 GHz has no channels either: then the rules of
+     * the country may not have arrived yet.
+     */
+    @VisibleForTesting
+    void replaceUnavailable6g() {
+        if (is6gAvailable() || !is5gAvailable()) {
+            return;
+        }
+        SoftApConfiguration config = mWifiManager.getSoftApConfiguration();
+        if (config == null || !has6Ghz(config)
+                || getSpeedTypeOfConfiguration(config) != SPEED_UNKNOWN) {
+            return;
+        }
+        Log.i(TAG, "6 GHz is not allowed in this country, changing the hotspot to 5 GHz");
+        setSpeedType(SPEED_5GHZ);
+    }
+
+    protected class ActiveCountryCodeChangedCallback implements
+            WifiManager.ActiveCountryCodeChangedCallback {
+        @Override
+        public void onActiveCountryCodeChanged(String country) {
+            log("onActiveCountryCodeChanged(), country:" + country);
+            purgeRefreshData();
+            refresh();
+            replaceUnavailable6g();
+        }
+
+        @Override
+        public void onCountryCodeInactive() {
+        }
     }
 
     /**

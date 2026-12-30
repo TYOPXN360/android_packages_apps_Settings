@@ -591,6 +591,42 @@ public class WifiHotspotRepositoryTest {
     }
 
     @Test
+    public void replaceUnavailable6g_only6gChannelBut6gUnavailable_changesTo5g() {
+        mRepository.mBand6g.hasChannels = false;
+        SoftApConfiguration config = new SoftApConfiguration.Builder()
+                .setBand(BAND_6GHZ)
+                .setPassphrase(WIFI_PASSWORD, SECURITY_TYPE_WPA3_SAE)
+                .build();
+        when(mWifiManager.getSoftApConfiguration()).thenReturn(config);
+
+        mRepository.replaceUnavailable6g();
+
+        verify(mWifiManager).setSoftApConfiguration(mSoftApConfigCaptor.capture());
+        assertThat(mSoftApConfigCaptor.getValue().getBand()).isEqualTo(BAND_5GHZ);
+    }
+
+    @Test
+    public void replaceUnavailable6g_6gAvailable_keepsConfig() {
+        mockConfigSpeedType(SPEED_6GHZ);
+
+        mRepository.replaceUnavailable6g();
+
+        verify(mWifiManager, never()).setSoftApConfiguration(any());
+    }
+
+    @Test
+    public void replaceUnavailable6g_no5gChannelsEither_keepsConfig() {
+        mRepository.mBand5g.hasChannels = false;
+        mRepository.mBand6g.hasChannels = false;
+        SoftApConfiguration config = new SoftApConfiguration.Builder().setBand(BAND_6GHZ).build();
+        when(mWifiManager.getSoftApConfiguration()).thenReturn(config);
+
+        mRepository.replaceUnavailable6g();
+
+        verify(mWifiManager, never()).setSoftApConfiguration(any());
+    }
+
+    @Test
     public void setSpeedType_sameValue_doNotSetConfig() {
         doReturn(SPEED_6GHZ).when(mSpeedType).getValue();
         SoftApConfiguration config = new SoftApConfiguration.Builder()

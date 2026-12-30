@@ -72,6 +72,7 @@ public class WifiHotspotSpeedViewModel extends AndroidViewModel {
         mWifiHotspotRepository.get6gAvailable().observeForever(m6gAvailableObserver);
         mWifiHotspotRepository.get5gAvailable().observeForever(m5gAvailableObserver);
         mWifiHotspotRepository.getSpeedType().observeForever(mSpeedTypeObserver);
+        mWifiHotspotRepository.setAutoRefresh(true);
 
         // Show individual bands regardless of bridged AP concurrency support.
         mSpeedInfo6g.mIsVisible = mWifiHotspotRepository.is6GHzBandSupported();
