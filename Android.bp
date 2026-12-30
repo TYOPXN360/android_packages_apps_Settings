@@ -48,6 +48,7 @@ android_library {
     srcs: [
         "src/**/*.java",
         "src/**/*.kt",
+        ":zeroone-sdk-settings-sources",
     ],
     exclude_srcs: [
     ],
