@@ -88,6 +88,8 @@ public class WifiTetherSettings extends RestrictedDashboardFragment
     @VisibleForTesting
     static final String KEY_WIFI_TETHER_HIDDEN_SSID =
             WifiTetherHiddenSsidPreferenceController.PREF_KEY;
+    private static final String KEY_HOTSPOT_GUARD = "zeroone_hotspot_guard";
+    private static final String KEY_HOTSPOT_DATA_LIMIT = "zeroone_hotspot_data_limit";
 
     @VisibleForTesting
     SettingsMainSwitchBar mMainSwitchBar;
@@ -415,6 +417,8 @@ public class WifiTetherSettings extends RestrictedDashboardFragment
                 keys.add(KEY_WIFI_TETHER_MAXIMIZE_COMPATIBILITY);
                 keys.add(KEY_WIFI_TETHER_CLIENT_MANAGER);
                 keys.add(KEY_WIFI_TETHER_HIDDEN_SSID);
+                keys.add(KEY_HOTSPOT_GUARD);
+                keys.add(KEY_HOTSPOT_DATA_LIMIT);
                 keys.add(KEY_WIFI_HOTSPOT_SPEED);
                 keys.add(KEY_INSTANT_HOTSPOT);
             } else {

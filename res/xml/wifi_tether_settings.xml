@@ -77,4 +77,22 @@
         android:key="wifi_tether_hidden_ssid"
         android:title="@string/wifi_hotspot_hidden_ssid_title"
         android:summary="@string/wifi_hotspot_hidden_ssid_summary" />
+
+    <PreferenceCategory
+        android:key="zeroone_hotspot_guard_category"
+        android:title="@string/zeroone_hotspot_guard_title">
+
+        <Preference
+            android:key="zeroone_hotspot_guard"
+            android:title="@string/zeroone_hotspot_guard_session"
+            android:summary="@string/summary_placeholder"
+            settings:controller="com.android.settings.wifi.tether.HotspotGuardPreferenceController" />
+
+        <ListPreference
+            android:key="zeroone_hotspot_data_limit"
+            android:persistent="false"
+            android:title="@string/zeroone_hotspot_guard_limit"
+            android:summary="@string/summary_placeholder"
+            settings:controller="com.android.settings.wifi.tether.HotspotDataLimitPreferenceController" />
+    </PreferenceCategory>
 </PreferenceScreen>
