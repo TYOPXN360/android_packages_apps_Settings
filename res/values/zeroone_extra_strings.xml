@@ -586,10 +586,12 @@
     <!-- Live Tethering Guard on the hotspot page -->
     <string name="zeroone_hotspot_guard_title">Live Tethering Guard</string>
     <string name="zeroone_hotspot_guard_session">This session</string>
-    <string name="zeroone_hotspot_guard_active">Connected devices: %1$d · Data used: %2$s</string>
+    <string name="zeroone_hotspot_guard_active">Connected devices: %1$d · Mobile data used: %2$s</string>
     <string name="zeroone_hotspot_guard_last_session">Hotspot is off · Last session: %1$s</string>
     <string name="zeroone_hotspot_guard_off">Hotspot is off</string>
     <string name="zeroone_hotspot_guard_limit">Data limit per session</string>
     <string name="zeroone_hotspot_guard_limit_summary">Turns the hotspot off after %1$s</string>
+    <string name="zeroone_hotspot_guard_custom">Custom…</string>
+    <string name="zeroone_hotspot_guard_custom_range">From %1$s to %2$s</string>
     <string name="zeroone_hotspot_guard_no_limit">No limit</string>
 </resources>

@@ -180,10 +180,12 @@
     <!-- Live Tethering Guard on the hotspot page -->
     <string name="zeroone_hotspot_guard_title">Pengawas Hotspot Langsung</string>
     <string name="zeroone_hotspot_guard_session">Sesi ini</string>
-    <string name="zeroone_hotspot_guard_active">Perangkat tersambung: %1$d · Data terpakai: %2$s</string>
+    <string name="zeroone_hotspot_guard_active">Perangkat tersambung: %1$d · Data seluler terpakai: %2$s</string>
     <string name="zeroone_hotspot_guard_last_session">Hotspot mati · Sesi terakhir: %1$s</string>
     <string name="zeroone_hotspot_guard_off">Hotspot mati</string>
     <string name="zeroone_hotspot_guard_limit">Batas kuota per sesi</string>
     <string name="zeroone_hotspot_guard_limit_summary">Hotspot mati setelah %1$s</string>
+    <string name="zeroone_hotspot_guard_custom">Atur sendiri…</string>
+    <string name="zeroone_hotspot_guard_custom_range">Dari %1$s sampai %2$s</string>
     <string name="zeroone_hotspot_guard_no_limit">Tanpa batas</string>
 </resources>
